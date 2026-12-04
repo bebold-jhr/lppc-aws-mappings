@@ -639,6 +639,7 @@
   "aws_subnets",
   "aws_synthetics_runtime_version",
   "aws_synthetics_runtime_versions",
+  "aws_timestreaminfluxdb_db_backups",
   "aws_timestreamwrite_database",
   "aws_timestreamwrite_table",
   "aws_transfer_connector",
