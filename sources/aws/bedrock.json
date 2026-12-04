@@ -56,6 +56,74 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "ArchiveAnthropicAgent",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-agent"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ArchiveAnthropicMemoryStore",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ArchiveAnthropicSession",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ArchiveAnthropicSessionThread",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ArchiveProject",
     "Annotations" : {
       "Properties" : {
@@ -337,6 +405,133 @@
     },
     "Resources" : [ {
       "Name" : "agent"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateAnthropicAgent",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "agentcore-gateway"
+    }, {
+      "Name" : "anthropic-agent"
+    }, {
+      "Name" : "inference-profile"
+    }, {
+      "Name" : "s3-object"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateAnthropicMemory",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateAnthropicMemoryStore",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateAnthropicSession",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "agentcore-gateway"
+    }, {
+      "Name" : "agentcore-runtime"
+    }, {
+      "Name" : "anthropic-agent",
+      "ConditionKeys" : [ "bedrock:AnthropicAgentsOverrideMcpServers", "bedrock:AnthropicAgentsOverrideModel", "bedrock:AnthropicAgentsOverrideSkills", "bedrock:AnthropicAgentsOverrideSystem", "bedrock:AnthropicAgentsOverrideTools" ]
+    }, {
+      "Name" : "anthropic-memory-store",
+      "ConditionKeys" : [ "bedrock:AnthropicMemoryStoreAccess" ]
+    }, {
+      "Name" : "anthropic-self-hosted"
+    }, {
+      "Name" : "anthropic-session"
+    }, {
+      "Name" : "inference-profile"
+    }, {
+      "Name" : "s3-object"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateAnthropicSessionAttachment",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateAnthropicSessionConnection",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -987,6 +1182,30 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "CreateSmartRouter",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "application-inference-profile"
+    }, {
+      "Name" : "foundation-model"
+    }, {
+      "Name" : "inference-profile"
+    }, {
+      "Name" : "smart-router"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DeleteAccountDataRetentionStorage",
     "Annotations" : {
       "Properties" : {
@@ -1086,6 +1305,57 @@
     },
     "Resources" : [ {
       "Name" : "agent"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteAnthropicMemory",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteAnthropicMemoryStore",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteAnthropicSession",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -1643,6 +1913,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "DeleteSmartRouter",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "smart-router"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DeregisterMarketplaceModelEndpoint",
     "Annotations" : {
       "Properties" : {
@@ -1939,6 +2226,244 @@
     },
     "Resources" : [ {
       "Name" : "agent"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicAgent",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-agent"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicEncryptionConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-encryption-configuration"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicMemories",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicMemory",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicMemoryStore",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicMemoryVersion",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicMemoryVersions",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSession",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSessionEvents",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSessionEventsWithResponseStream",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSessionThread",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSessionThreadEvents",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSessionThreadEventsWithResponseStream",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetAnthropicSessionThreads",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -2918,6 +3443,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "GetSmartRouter",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "smart-router"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "GetTrustedAccessProgram",
     "ActionConditionKeys" : [ "bedrock:Provider" ],
     "Annotations" : {
@@ -3235,7 +3777,7 @@
     }
   }, {
     "Name" : "InvokeModel",
-    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "bedrock:GuardrailIdentifier", "bedrock:InferenceProfileArn", "bedrock:ModelArn", "bedrock:ProjectArn", "bedrock:PromptRouterArn", "bedrock:ServiceTier" ],
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "bedrock:GuardrailIdentifier", "bedrock:InferenceProfileArn", "bedrock:ModelArn", "bedrock:ProjectArn", "bedrock:PromptRouterArn", "bedrock:ServiceTier", "bedrock:SmartRouterArn" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : true,
@@ -3268,6 +3810,8 @@
     }, {
       "Name" : "provisioned-model"
     }, {
+      "Name" : "smart-router"
+    }, {
       "Name" : "system-tool"
     } ],
     "SupportedBy" : {
@@ -3276,7 +3820,7 @@
     }
   }, {
     "Name" : "InvokeModelWithResponseStream",
-    "ActionConditionKeys" : [ "bedrock:GuardrailIdentifier", "bedrock:InferenceProfileArn", "bedrock:ModelArn", "bedrock:ProjectArn", "bedrock:PromptRouterArn", "bedrock:ServiceTier" ],
+    "ActionConditionKeys" : [ "bedrock:GuardrailIdentifier", "bedrock:InferenceProfileArn", "bedrock:ModelArn", "bedrock:ProjectArn", "bedrock:PromptRouterArn", "bedrock:ServiceTier", "bedrock:SmartRouterArn" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : true,
@@ -3306,6 +3850,8 @@
       "Name" : "prompt-router"
     }, {
       "Name" : "provisioned-model"
+    }, {
+      "Name" : "smart-router"
     }, {
       "Name" : "system-tool"
     } ],
@@ -3447,6 +3993,74 @@
         "IsWrite" : false
       }
     },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListAnthropicAgentVersions",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-agent"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListAnthropicAgents",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "project"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListAnthropicMemoryStores",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "project"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListAnthropicSessions",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "project"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -4177,6 +4791,20 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "ListSmartRouters",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ListTagsForResource",
     "Annotations" : {
       "Properties" : {
@@ -4193,6 +4821,12 @@
       "Name" : "agent"
     }, {
       "Name" : "agent-alias"
+    }, {
+      "Name" : "anthropic-agent"
+    }, {
+      "Name" : "anthropic-memory-store"
+    }, {
+      "Name" : "anthropic-session"
     }, {
       "Name" : "application-inference-profile"
     }, {
@@ -4253,6 +4887,8 @@
       "Name" : "retrieval-instruction"
     }, {
       "Name" : "session"
+    }, {
+      "Name" : "smart-router"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -4356,6 +4992,23 @@
         "IsWrite" : true
       }
     },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "PutAnthropicEncryptionConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-encryption-configuration"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -4555,6 +5208,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "RedactAnthropicMemoryVersion",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "RegisterMarketplaceModelEndpoint",
     "Annotations" : {
       "Properties" : {
@@ -4635,6 +5305,57 @@
         "IsWrite" : true
       }
     },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "SelectModel",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "smart-router"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "SendAnthropicSessionEvents",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-session"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "SendKnowledgeBaseEntities",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "knowledge-base"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -4903,6 +5624,12 @@
     }, {
       "Name" : "agent-alias"
     }, {
+      "Name" : "anthropic-agent"
+    }, {
+      "Name" : "anthropic-memory-store"
+    }, {
+      "Name" : "anthropic-session"
+    }, {
       "Name" : "application-inference-profile"
     }, {
       "Name" : "async-invoke"
@@ -4962,6 +5689,8 @@
       "Name" : "retrieval-instruction"
     }, {
       "Name" : "session"
+    }, {
+      "Name" : "smart-router"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -4986,6 +5715,12 @@
     }, {
       "Name" : "agent-alias"
     }, {
+      "Name" : "anthropic-agent"
+    }, {
+      "Name" : "anthropic-memory-store"
+    }, {
+      "Name" : "anthropic-session"
+    }, {
       "Name" : "application-inference-profile"
     }, {
       "Name" : "async-invoke"
@@ -5045,6 +5780,8 @@
       "Name" : "retrieval-instruction"
     }, {
       "Name" : "session"
+    }, {
+      "Name" : "smart-router"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -5137,6 +5874,86 @@
       "Name" : "agent"
     }, {
       "Name" : "knowledge-base"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateAnthropicAgent",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "agentcore-gateway"
+    }, {
+      "Name" : "anthropic-agent"
+    }, {
+      "Name" : "inference-profile"
+    }, {
+      "Name" : "s3-object"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateAnthropicMemory",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateAnthropicMemoryStore",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "anthropic-memory-store"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateAnthropicSession",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "agentcore-gateway"
+    }, {
+      "Name" : "anthropic-agent",
+      "ConditionKeys" : [ "bedrock:AnthropicAgentsOverrideMcpServers", "bedrock:AnthropicAgentsOverrideSkills", "bedrock:AnthropicAgentsOverrideTools" ]
+    }, {
+      "Name" : "anthropic-session",
+      "ConditionKeys" : [ "bedrock:AnthropicAgentsCreatorRoleArn" ]
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -5393,6 +6210,7 @@
     "ActionConditionKeys" : [ "bedrock:DataRetentionMode" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -5483,6 +6301,29 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "UpdateSmartRouter",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "application-inference-profile"
+    }, {
+      "Name" : "foundation-model"
+    }, {
+      "Name" : "inference-profile"
+    }, {
+      "Name" : "smart-router"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ValidateFlowDefinition",
     "Annotations" : {
       "Properties" : {
@@ -5507,6 +6348,27 @@
   }, {
     "Name" : "aws:TagKeys",
     "Types" : [ "ArrayOfString" ]
+  }, {
+    "Name" : "bedrock:AnthropicAgentsCreatorRoleArn",
+    "Types" : [ "ARN" ]
+  }, {
+    "Name" : "bedrock:AnthropicAgentsOverrideMcpServers",
+    "Types" : [ "Bool" ]
+  }, {
+    "Name" : "bedrock:AnthropicAgentsOverrideModel",
+    "Types" : [ "Bool" ]
+  }, {
+    "Name" : "bedrock:AnthropicAgentsOverrideSkills",
+    "Types" : [ "Bool" ]
+  }, {
+    "Name" : "bedrock:AnthropicAgentsOverrideSystem",
+    "Types" : [ "Bool" ]
+  }, {
+    "Name" : "bedrock:AnthropicAgentsOverrideTools",
+    "Types" : [ "Bool" ]
+  }, {
+    "Name" : "bedrock:AnthropicMemoryStoreAccess",
+    "Types" : [ "String" ]
   }, {
     "Name" : "bedrock:BearerTokenType",
     "Types" : [ "String" ]
@@ -5537,6 +6399,9 @@
   }, {
     "Name" : "bedrock:ServiceTier",
     "Types" : [ "String" ]
+  }, {
+    "Name" : "bedrock:SmartRouterArn",
+    "Types" : [ "ARN" ]
   }, {
     "Name" : "bedrock:ThirdPartyKnowledgeBaseCredentialsSecretArn",
     "Types" : [ "ARN" ]
@@ -5799,9 +6664,6 @@
   }, {
     "Name" : "CreateAutomatedReasoningPolicyTestCase",
     "AuthorizedActions" : [ {
-      "Name" : "CallWithBearerToken",
-      "Service" : "bedrock"
-    }, {
       "Name" : "CreateAutomatedReasoningPolicyTestCase",
       "Service" : "bedrock"
     } ],
@@ -7926,9 +8788,6 @@
   }, {
     "Name" : "ListAutomatedReasoningPolicyTestResults",
     "AuthorizedActions" : [ {
-      "Name" : "CallWithBearerToken",
-      "Service" : "bedrock"
-    }, {
       "Name" : "ListAutomatedReasoningPolicyTestResults",
       "Service" : "bedrock"
     } ],
@@ -8289,9 +9148,6 @@
   }, {
     "Name" : "ListModelInvocationJobs",
     "AuthorizedActions" : [ {
-      "Name" : "CallWithBearerToken",
-      "Service" : "bedrock"
-    }, {
       "Name" : "ListModelInvocationJobs",
       "Service" : "bedrock"
     } ],
@@ -8704,9 +9560,6 @@
   }, {
     "Name" : "StartAutomatedReasoningPolicyTestWorkflow",
     "AuthorizedActions" : [ {
-      "Name" : "CallWithBearerToken",
-      "Service" : "bedrock"
-    }, {
       "Name" : "InvokeAutomatedReasoningPolicy",
       "Service" : "bedrock"
     }, {
@@ -8746,6 +9599,9 @@
   }, {
     "Name" : "StartTrustedAccessProgramAccountApplication",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "StartTrustedAccessProgramAccountApplication",
       "Service" : "bedrock"
     } ],
@@ -9147,6 +10003,13 @@
     } ]
   }, {
     "Name" : "UpdateProject",
+    "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
+      "Name" : "UpdateProject",
+      "Service" : "bedrock"
+    } ],
     "SDK" : [ {
       "Name" : "bedrock",
       "Method" : "update_project",
@@ -9223,6 +10086,30 @@
     "Name" : "agent-alias",
     "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:agent-alias/${AgentId}/${AgentAliasId}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
+    "Name" : "agentcore-gateway",
+    "ARNFormats" : [ "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:gateway/${GatewayId}" ]
+  }, {
+    "Name" : "agentcore-runtime",
+    "ARNFormats" : [ "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:runtime/${RuntimeId}" ]
+  }, {
+    "Name" : "anthropic-agent",
+    "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-agent/${AgentId}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
+    "Name" : "anthropic-encryption-configuration",
+    "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-encryption-configuration/default" ]
+  }, {
+    "Name" : "anthropic-memory-store",
+    "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-memory-store/${MemoryStoreId}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
+    "Name" : "anthropic-self-hosted",
+    "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-self-hosted" ]
+  }, {
+    "Name" : "anthropic-session",
+    "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-session/${SessionId}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "bedrock:AnthropicAgentsCreatorRoleArn" ]
   }, {
     "Name" : "application-inference-profile",
     "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:application-inference-profile/${ResourceId}" ],
@@ -9361,8 +10248,15 @@
     "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:retrieval-instruction/${RetrievalInstructionId}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
+    "Name" : "s3-object",
+    "ARNFormats" : [ "arn:${Partition}:s3:::${BucketName}/${ObjectName}" ]
+  }, {
     "Name" : "session",
     "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:session/${SessionId}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
+    "Name" : "smart-router",
+    "ARNFormats" : [ "arn:${Partition}:bedrock:${Region}:${Account}:smart-router/${ResourceId}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "system-tool",

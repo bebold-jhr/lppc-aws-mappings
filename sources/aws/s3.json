@@ -1106,6 +1106,24 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "GetBucketDefaultStorageClass",
+    "ActionConditionKeys" : [ "s3:ResourceAccount", "s3:TlsVersion", "s3:authType", "s3:signatureAge", "s3:signatureversion", "s3:x-amz-content-sha256" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "bucket"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "GetBucketLocation",
     "ActionConditionKeys" : [ "s3:ResourceAccount", "s3:TlsVersion", "s3:authType", "s3:signatureAge", "s3:signatureversion", "s3:x-amz-content-sha256" ],
     "Annotations" : {
@@ -1393,6 +1411,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "GetIncompleteUpload",
+    "ActionConditionKeys" : [ "s3:ExistingObjectTag/<key>", "s3:ResourceAccount", "s3:TlsVersion", "s3:authType", "s3:signatureAge", "s3:signatureversion", "s3:x-amz-content-sha256" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "object"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "GetIntelligentTieringConfiguration",
@@ -2566,6 +2602,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "PutBucketDefaultStorageClass",
+    "ActionConditionKeys" : [ "s3:ResourceAccount", "s3:TlsVersion", "s3:authType", "s3:signatureAge", "s3:signatureversion", "s3:x-amz-content-sha256" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "bucket"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "PutBucketLogging",
@@ -4600,6 +4654,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "GetBucketDefaultStorageClass",
+    "SDK" : [ {
+      "Name" : "s3",
+      "Method" : "get_bucket_default_storage_class",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "GetBucketEncryption",
     "AuthorizedActions" : [ {
       "Name" : "GetEncryptionConfiguration",
@@ -5037,6 +5098,13 @@
     "SDK" : [ {
       "Name" : "s3",
       "Method" : "get_object_torrent",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetPart",
+    "SDK" : [ {
+      "Name" : "s3",
+      "Method" : "get_part",
       "Package" : "Boto3"
     } ]
   }, {
@@ -5495,6 +5563,13 @@
     "SDK" : [ {
       "Name" : "s3",
       "Method" : "put_bucket_cors",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutBucketDefaultStorageClass",
+    "SDK" : [ {
+      "Name" : "s3",
+      "Method" : "put_bucket_default_storage_class",
       "Package" : "Boto3"
     } ]
   }, {

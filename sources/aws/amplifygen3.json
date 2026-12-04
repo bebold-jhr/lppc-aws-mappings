@@ -5,6 +5,7 @@
     "Name" : "AcceptForkPullRequestDeployment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -91,6 +92,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -109,6 +111,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -127,6 +130,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -145,6 +149,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -163,6 +168,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -180,6 +186,7 @@
     "Name" : "CreateIntegrationConnection",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -198,6 +205,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -215,6 +223,7 @@
     "Name" : "CreateSourceUpload",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -229,6 +238,7 @@
     "Name" : "DeleteAlias",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -246,6 +256,7 @@
     "Name" : "DeleteApp",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -263,6 +274,7 @@
     "Name" : "DeleteBackendFromApp",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -280,6 +292,7 @@
     "Name" : "DeleteBranch",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -297,6 +310,7 @@
     "Name" : "DeleteDeployment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -314,6 +328,7 @@
     "Name" : "DeleteDomainAssociation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -331,6 +346,7 @@
     "Name" : "DeleteEnvironment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -348,6 +364,7 @@
     "Name" : "DeleteEnvironmentVariables",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -365,6 +382,7 @@
     "Name" : "DeleteGitConnection",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -379,6 +397,7 @@
     "Name" : "DeleteIdentityProviderConfig",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -396,6 +415,7 @@
     "Name" : "DeleteIntegrationConfiguration",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -413,6 +433,7 @@
     "Name" : "DeleteIntegrationConnection",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -427,6 +448,7 @@
     "Name" : "DeleteNetworkConnector",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -444,6 +466,7 @@
     "Name" : "DeleteSourceUpload",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -458,6 +481,7 @@
     "Name" : "DisableAccessControl",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -492,6 +516,7 @@
     "Name" : "EnableAccessControl",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -509,6 +534,7 @@
     "Name" : "GetAccessControl",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -526,6 +552,7 @@
     "Name" : "GetAlias",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -543,6 +570,7 @@
     "Name" : "GetApiKey",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -560,6 +588,7 @@
     "Name" : "GetApp",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -577,6 +606,7 @@
     "Name" : "GetBranch",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -594,6 +624,7 @@
     "Name" : "GetDeployment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -611,6 +642,7 @@
     "Name" : "GetDomainAssociation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -628,6 +660,7 @@
     "Name" : "GetDomainConnectUrl",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -645,6 +678,7 @@
     "Name" : "GetEnvironment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -662,6 +696,7 @@
     "Name" : "GetEnvironmentsForNetworkConnector",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -679,6 +714,7 @@
     "Name" : "GetFile",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -693,6 +729,7 @@
     "Name" : "GetFolder",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -707,6 +744,7 @@
     "Name" : "GetIdentityProviderConfig",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -724,6 +762,7 @@
     "Name" : "GetIntegrationConfiguration",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -741,6 +780,7 @@
     "Name" : "GetIntegrationConnection",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -755,6 +795,7 @@
     "Name" : "GetNetworkConnector",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -772,6 +813,7 @@
     "Name" : "GetRestoreWindow",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -789,6 +831,7 @@
     "Name" : "GetSourceUpload",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -820,6 +863,7 @@
     "Name" : "ListAccessControls",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -837,6 +881,7 @@
     "Name" : "ListAliases",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -854,6 +899,7 @@
     "Name" : "ListApiKeys",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -871,6 +917,7 @@
     "Name" : "ListApps",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -885,6 +932,7 @@
     "Name" : "ListBranches",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -902,6 +950,7 @@
     "Name" : "ListDeploymentsForApp",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -919,6 +968,7 @@
     "Name" : "ListDeploymentsForEnvironment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -936,6 +986,7 @@
     "Name" : "ListDomainAssociationsForAccount",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -950,6 +1001,7 @@
     "Name" : "ListDomainAssociationsForApp",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -967,6 +1019,7 @@
     "Name" : "ListEnvironmentVariables",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -984,6 +1037,7 @@
     "Name" : "ListEnvironments",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1001,6 +1055,7 @@
     "Name" : "ListGitBranches",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1015,6 +1070,7 @@
     "Name" : "ListGitConnections",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1029,6 +1085,7 @@
     "Name" : "ListIntegrationConfigurations",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1043,6 +1100,7 @@
     "Name" : "ListIntegrationConnections",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1057,6 +1115,7 @@
     "Name" : "ListIntegrationTypes",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1071,6 +1130,7 @@
     "Name" : "ListNetworkConnectors",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1085,6 +1145,7 @@
     "Name" : "ListPlanViolations",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1099,6 +1160,7 @@
     "Name" : "ListRepositories",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1127,6 +1189,7 @@
     "Name" : "ListSourceUploads",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1141,6 +1204,7 @@
     "Name" : "ListTagsForResource",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1172,6 +1236,7 @@
     "Name" : "PutEnvironmentVariables",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1189,6 +1254,7 @@
     "Name" : "PutIdentityProviderConfig",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1206,6 +1272,7 @@
     "Name" : "ResetCache",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1223,6 +1290,7 @@
     "Name" : "RestoreBranch",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1240,6 +1308,7 @@
     "Name" : "ResumeBackend",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1257,6 +1326,7 @@
     "Name" : "RevokeApiKey",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1291,6 +1361,7 @@
     "Name" : "StartAuthorizationFlow",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1305,6 +1376,7 @@
     "Name" : "StartCacheRevalidation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1323,6 +1395,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : true,
@@ -1355,6 +1428,7 @@
     "ActionConditionKeys" : [ "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : true,
@@ -1386,6 +1460,7 @@
     "Name" : "UpdateAccessControl",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1403,6 +1478,7 @@
     "Name" : "UpdateAliasRouting",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1420,6 +1496,7 @@
     "Name" : "UpdateApp",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1437,6 +1514,7 @@
     "Name" : "UpdateDomainAssociation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1454,6 +1532,7 @@
     "Name" : "UpdateEnvironment",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1471,6 +1550,7 @@
     "Name" : "UpdateIntegrationConfiguration",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1488,6 +1568,7 @@
     "Name" : "UpdateNetworkConnector",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1511,6 +1592,960 @@
   }, {
     "Name" : "aws:TagKeys",
     "Types" : [ "ArrayOfString" ]
+  } ],
+  "Operations" : [ {
+    "Name" : "AcceptForkPullRequestDeployment",
+    "AuthorizedActions" : [ {
+      "Name" : "AcceptForkPullRequestDeployment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "accept_fork_pull_request_deployment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CancelGradualRollout",
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "cancel_gradual_rollout",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateApp",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateApp",
+      "Service" : "amplifygen3"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "amplifygen3.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateDeployment",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateDeployment",
+      "Service" : "amplifygen3"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_deployment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateDomainAssociation",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateDomainAssociation",
+      "Service" : "amplifygen3"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_domain_association",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateEnvironment",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateEnvironment",
+      "Service" : "amplifygen3"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "amplifygen3.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_environment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateIntegrationConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateIntegrationConfiguration",
+      "Service" : "amplifygen3"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_integration_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateIntegrationConnection",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateIntegrationConnection",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_integration_connection",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateNetworkConnector",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateNetworkConnector",
+      "Service" : "amplifygen3"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "amplifygen3.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_network_connector",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateSourceUpload",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateSourceUpload",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "create_source_upload",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteAlias",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteAlias",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_alias",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteApp",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteApp",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteBackendFromApp",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteBackendFromApp",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_backend_from_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteBranch",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteBranch",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_branch",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteDeployment",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteDeployment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_deployment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteDomainAssociation",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteDomainAssociation",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_domain_association",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteEnvironment",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteEnvironment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_environment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteEnvironmentVariables",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteEnvironmentVariables",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_environment_variables",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteGitConnection",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteGitConnection",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_git_connection",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteIdentityProviderConfig",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteIdentityProviderConfig",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_identity_provider_config",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteIntegrationConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteIntegrationConfiguration",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_integration_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteIntegrationConnection",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteIntegrationConnection",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_integration_connection",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteNetworkConnector",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteNetworkConnector",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_network_connector",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteSourceUpload",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteSourceUpload",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "delete_source_upload",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DisableAccessControl",
+    "AuthorizedActions" : [ {
+      "Name" : "DisableAccessControl",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "disable_access_control",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "EnableAccessControl",
+    "AuthorizedActions" : [ {
+      "Name" : "EnableAccessControl",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "enable_access_control",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetAccessControl",
+    "AuthorizedActions" : [ {
+      "Name" : "GetAccessControl",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_access_control",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetAlias",
+    "AuthorizedActions" : [ {
+      "Name" : "GetAlias",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_alias",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetApiKey",
+    "AuthorizedActions" : [ {
+      "Name" : "GetApiKey",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_api_key",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetApp",
+    "AuthorizedActions" : [ {
+      "Name" : "GetApp",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetBranch",
+    "AuthorizedActions" : [ {
+      "Name" : "GetBranch",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_branch",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetDeployment",
+    "AuthorizedActions" : [ {
+      "Name" : "GetDeployment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_deployment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetDomainAssociation",
+    "AuthorizedActions" : [ {
+      "Name" : "GetDomainAssociation",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_domain_association",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetDomainConnectUrl",
+    "AuthorizedActions" : [ {
+      "Name" : "GetDomainConnectUrl",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_domain_connect_url",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetEnvironment",
+    "AuthorizedActions" : [ {
+      "Name" : "GetEnvironment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_environment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetEnvironmentsForNetworkConnector",
+    "AuthorizedActions" : [ {
+      "Name" : "GetEnvironmentsForNetworkConnector",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_environments_for_network_connector",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetFile",
+    "AuthorizedActions" : [ {
+      "Name" : "GetFile",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_file",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetFolder",
+    "AuthorizedActions" : [ {
+      "Name" : "GetFolder",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_folder",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetIdentityProviderConfig",
+    "AuthorizedActions" : [ {
+      "Name" : "GetIdentityProviderConfig",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_identity_provider_config",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetIntegrationConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "GetIntegrationConfiguration",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_integration_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetIntegrationConnection",
+    "AuthorizedActions" : [ {
+      "Name" : "GetIntegrationConnection",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_integration_connection",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetNetworkConnector",
+    "AuthorizedActions" : [ {
+      "Name" : "GetNetworkConnector",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_network_connector",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetRestoreWindow",
+    "AuthorizedActions" : [ {
+      "Name" : "GetRestoreWindow",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_restore_window",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetSourceUpload",
+    "AuthorizedActions" : [ {
+      "Name" : "GetSourceUpload",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "get_source_upload",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListAccessControls",
+    "AuthorizedActions" : [ {
+      "Name" : "ListAccessControls",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_access_controls",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListAliases",
+    "AuthorizedActions" : [ {
+      "Name" : "ListAliases",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_aliases",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListApiKeys",
+    "AuthorizedActions" : [ {
+      "Name" : "ListApiKeys",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_api_keys",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListApps",
+    "AuthorizedActions" : [ {
+      "Name" : "ListApps",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_apps",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListBranches",
+    "AuthorizedActions" : [ {
+      "Name" : "ListBranches",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_branches",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListDeploymentsForApp",
+    "AuthorizedActions" : [ {
+      "Name" : "ListDeploymentsForApp",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_deployments_for_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListDeploymentsForEnvironment",
+    "AuthorizedActions" : [ {
+      "Name" : "ListDeploymentsForEnvironment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_deployments_for_environment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListDomainAssociationsForAccount",
+    "AuthorizedActions" : [ {
+      "Name" : "ListDomainAssociationsForAccount",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_domain_associations_for_account",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListDomainAssociationsForApp",
+    "AuthorizedActions" : [ {
+      "Name" : "ListDomainAssociationsForApp",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_domain_associations_for_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListEnvironmentVariables",
+    "AuthorizedActions" : [ {
+      "Name" : "ListEnvironmentVariables",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_environment_variables",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListEnvironments",
+    "AuthorizedActions" : [ {
+      "Name" : "ListEnvironments",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_environments",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListGitBranches",
+    "AuthorizedActions" : [ {
+      "Name" : "ListGitBranches",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_git_branches",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListGitConnections",
+    "AuthorizedActions" : [ {
+      "Name" : "ListGitConnections",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_git_connections",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListIntegrationConfigurations",
+    "AuthorizedActions" : [ {
+      "Name" : "ListIntegrationConfigurations",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_integration_configurations",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListIntegrationConnections",
+    "AuthorizedActions" : [ {
+      "Name" : "ListIntegrationConnections",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_integration_connections",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListIntegrationTypes",
+    "AuthorizedActions" : [ {
+      "Name" : "ListIntegrationTypes",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_integration_types",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListNetworkConnectors",
+    "AuthorizedActions" : [ {
+      "Name" : "ListNetworkConnectors",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_network_connectors",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListPlanViolations",
+    "AuthorizedActions" : [ {
+      "Name" : "ListPlanViolations",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_plan_violations",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListRepositories",
+    "AuthorizedActions" : [ {
+      "Name" : "ListRepositories",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_repositories",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListSourceUploads",
+    "AuthorizedActions" : [ {
+      "Name" : "ListSourceUploads",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_source_uploads",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListTagsForResource",
+    "AuthorizedActions" : [ {
+      "Name" : "ListTagsForResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "list_tags_for_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutEnvironmentVariables",
+    "AuthorizedActions" : [ {
+      "Name" : "PutEnvironmentVariables",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "put_environment_variables",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutIdentityProviderConfig",
+    "AuthorizedActions" : [ {
+      "Name" : "PutIdentityProviderConfig",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "put_identity_provider_config",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ResetCache",
+    "AuthorizedActions" : [ {
+      "Name" : "ResetCache",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "reset_cache",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RestoreBranch",
+    "AuthorizedActions" : [ {
+      "Name" : "RestoreBranch",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "restore_branch",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ResumeBackend",
+    "AuthorizedActions" : [ {
+      "Name" : "ResumeBackend",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "resume_backend",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RevokeApiKey",
+    "AuthorizedActions" : [ {
+      "Name" : "RevokeApiKey",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "revoke_api_key",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RotateIdentityProviderSecret",
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "rotate_identity_provider_secret",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "StartAuthorizationFlow",
+    "AuthorizedActions" : [ {
+      "Name" : "StartAuthorizationFlow",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "start_authorization_flow",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "StartCacheRevalidation",
+    "AuthorizedActions" : [ {
+      "Name" : "StartCacheRevalidation",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "start_cache_revalidation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "TagResource",
+    "AuthorizedActions" : [ {
+      "Name" : "TagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "tag_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UntagResource",
+    "AuthorizedActions" : [ {
+      "Name" : "UntagResource",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "untag_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateAccessControl",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateAccessControl",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_access_control",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateAliasRouting",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateAliasRouting",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_alias_routing",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateApp",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateApp",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_app",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateDomainAssociation",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateDomainAssociation",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_domain_association",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateEnvironment",
+    "AuthorizedActions" : [ {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "amplifygen3.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
+      "Name" : "UpdateEnvironment",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_environment",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateIntegrationConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateIntegrationConfiguration",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_integration_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateNetworkConnector",
+    "AuthorizedActions" : [ {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "amplifygen3.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
+      "Name" : "UpdateNetworkConnector",
+      "Service" : "amplifygen3"
+    } ],
+    "SDK" : [ {
+      "Name" : "amplifygen3",
+      "Method" : "update_network_connector",
+      "Package" : "Boto3"
+    } ]
   } ],
   "Resources" : [ {
     "Name" : "Alias",

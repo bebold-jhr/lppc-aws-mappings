@@ -3,9 +3,10 @@
   "ServiceName" : "S3 Files",
   "Actions" : [ {
     "Name" : "ClientMount",
-    "ActionConditionKeys" : [ "s3files:AccessPointArn" ],
+    "ActionConditionKeys" : [ "s3files:AccessPointArn", "s3files:AccessedViaMountTarget", "s3files:AccessedViaRegionalEndpoint" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -21,7 +22,7 @@
     }
   }, {
     "Name" : "ClientRootAccess",
-    "ActionConditionKeys" : [ "s3files:AccessPointArn" ],
+    "ActionConditionKeys" : [ "s3files:AccessPointArn", "s3files:AccessedViaMountTarget", "s3files:AccessedViaRegionalEndpoint" ],
     "Annotations" : {
       "Properties" : {
         "IsList" : false,
@@ -39,7 +40,7 @@
     }
   }, {
     "Name" : "ClientWrite",
-    "ActionConditionKeys" : [ "s3files:AccessPointArn" ],
+    "ActionConditionKeys" : [ "s3files:AccessPointArn", "s3files:AccessedViaMountTarget", "s3files:AccessedViaRegionalEndpoint" ],
     "Annotations" : {
       "Properties" : {
         "IsList" : false,
@@ -86,6 +87,24 @@
         "IsWrite" : true
       }
     },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateMountSession",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "file-system"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -454,6 +473,12 @@
     "Name" : "s3files:AccessPointArn",
     "Types" : [ "ARN" ]
   }, {
+    "Name" : "s3files:AccessedViaMountTarget",
+    "Types" : [ "Bool" ]
+  }, {
+    "Name" : "s3files:AccessedViaRegionalEndpoint",
+    "Types" : [ "Bool" ]
+  }, {
     "Name" : "s3files:CreateAction",
     "Types" : [ "String" ]
   } ],
@@ -489,6 +514,20 @@
     "SDK" : [ {
       "Name" : "s3files",
       "Method" : "create_file_system",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateMountSession",
+    "AuthorizedActions" : [ {
+      "Name" : "ClientMount",
+      "Service" : "s3files"
+    }, {
+      "Name" : "CreateMountSession",
+      "Service" : "s3files"
+    } ],
+    "SDK" : [ {
+      "Name" : "s3files",
+      "Method" : "create_mount_session",
       "Package" : "Boto3"
     } ]
   }, {

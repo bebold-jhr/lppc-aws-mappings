@@ -475,6 +475,31 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "DescribeBudgetSpend",
+    "AuthorizedActions" : [ {
+      "Name" : "ViewBilling",
+      "Service" : "aws-portal"
+    } ],
+    "SDK" : [ {
+      "Name" : "budgets",
+      "Method" : "describe_budget_spend",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DescribeBudgetSpendForPrincipal",
+    "AuthorizedActions" : [ {
+      "Name" : "ViewBilling",
+      "Service" : "aws-portal"
+    }, {
+      "Name" : "ViewBudget",
+      "Service" : "budgets"
+    } ],
+    "SDK" : [ {
+      "Name" : "budgets",
+      "Method" : "describe_budget_spend_for_principal",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "DescribeBudgets",
     "AuthorizedActions" : [ {
       "Name" : "ViewBilling",

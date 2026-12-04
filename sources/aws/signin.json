@@ -115,7 +115,7 @@
     }
   }, {
     "Name" : "CreateOAuth2Token",
-    "ActionConditionKeys" : [ "signin:PutSignInDurationBlock" ],
+    "ActionConditionKeys" : [ "signin:MaxSigninSessionDuration" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -350,6 +350,9 @@
     }
   } ],
   "ConditionKeys" : [ {
+    "Name" : "signin:MaxSigninSessionDuration",
+    "Types" : [ "Numeric" ]
+  }, {
     "Name" : "signin:OAuthClientAuthentication",
     "Types" : [ "String" ]
   }, {
@@ -367,9 +370,6 @@
   }, {
     "Name" : "signin:PrincipalArn",
     "Types" : [ "ARN" ]
-  }, {
-    "Name" : "signin:PutSignInDurationBlock",
-    "Types" : [ "Bool" ]
   } ],
   "Operations" : [ {
     "Name" : "BatchRevokeSessions",

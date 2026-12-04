@@ -58,6 +58,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "AuthorizePaymentIntent",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "BatchCreateMemoryRecords",
     "ActionConditionKeys" : [ "bedrock-agentcore:namespace" ],
     "Annotations" : {
@@ -127,6 +145,42 @@
     },
     "Resources" : [ {
       "Name" : "memory"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CancelPaymentIntent",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CapturePaymentIntent",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -284,6 +338,24 @@
         "IsWrite" : true
       }
     },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateBuyerApprovalUrl",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -622,6 +694,24 @@
     }
   }, {
     "Name" : "CreatePaymentInstrument",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreatePaymentIntent",
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : true,
@@ -2211,6 +2301,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "GetPaymentIntent",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "GetPaymentManager",
     "Annotations" : {
       "Properties" : {
@@ -2630,6 +2738,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "InitiatePaymentIntent",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "InvokeAgentRuntime",
     "Annotations" : {
       "Properties" : {
@@ -2641,6 +2767,10 @@
       }
     },
     "Resources" : [ {
+      "Name" : "harness"
+    }, {
+      "Name" : "harness-endpoint"
+    }, {
       "Name" : "runtime"
     }, {
       "Name" : "runtime-endpoint"
@@ -2661,6 +2791,10 @@
       }
     },
     "Resources" : [ {
+      "Name" : "harness"
+    }, {
+      "Name" : "harness-endpoint"
+    }, {
       "Name" : "runtime"
     }, {
       "Name" : "runtime-endpoint"
@@ -2680,6 +2814,10 @@
       }
     },
     "Resources" : [ {
+      "Name" : "harness"
+    }, {
+      "Name" : "harness-endpoint"
+    }, {
       "Name" : "runtime"
     }, {
       "Name" : "runtime-endpoint"
@@ -3939,6 +4077,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "QuarantineAgentRuntime",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "runtime"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ResetTokenVaultKeyMaterial",
     "Annotations" : {
       "Properties" : {
@@ -3970,6 +4125,24 @@
     },
     "Resources" : [ {
       "Name" : "memory"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "RotatePaymentConnectorCredentials",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "payment-manager"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -4323,6 +4496,23 @@
       "Name" : "workload-identity"
     }, {
       "Name" : "workload-identity-directory"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UnquarantineAgentRuntime",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "runtime"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -5096,6 +5286,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "AuthorizePaymentIntent",
+    "AuthorizedActions" : [ {
+      "Name" : "AuthorizePaymentIntent",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "authorize_payment_intent",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "BatchCreateMemoryRecords",
     "AuthorizedActions" : [ {
       "Name" : "BatchCreateMemoryRecords",
@@ -5146,6 +5347,28 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "CancelPaymentIntent",
+    "AuthorizedActions" : [ {
+      "Name" : "CancelPaymentIntent",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "cancel_payment_intent",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CapturePaymentIntent",
+    "AuthorizedActions" : [ {
+      "Name" : "CapturePaymentIntent",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "capture_payment_intent",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "CompleteResourceTokenAuth",
     "AuthorizedActions" : [ {
       "Name" : "CompleteResourceTokenAuth",
@@ -5189,6 +5412,9 @@
       "Context" : {
         "iam:PassedToService" : [ "bedrock-agentcore.amazonaws.com" ]
       },
+      "Service" : "iam"
+    }, {
+      "Name" : "PassWorkloadIdentityTemplate",
       "Service" : "iam"
     }, {
       "Name" : "TagResource",
@@ -5259,6 +5485,17 @@
     "SDK" : [ {
       "Name" : "bedrock-agentcore-control",
       "Method" : "create_browser_profile",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateBuyerApprovalUrl",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateBuyerApprovalUrl",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "create_buyer_approval_url",
       "Package" : "Boto3"
     } ]
   }, {
@@ -5395,6 +5632,9 @@
       "Context" : {
         "iam:PassedToService" : [ "bedrock-agentcore.amazonaws.com" ]
       },
+      "Service" : "iam"
+    }, {
+      "Name" : "PassWorkloadIdentityTemplate",
       "Service" : "iam"
     }, {
       "Name" : "SynchronizeGatewayTargets",
@@ -5581,6 +5821,17 @@
     "SDK" : [ {
       "Name" : "bedrock-agentcore",
       "Method" : "create_payment_instrument",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreatePaymentIntent",
+    "AuthorizedActions" : [ {
+      "Name" : "CreatePaymentIntent",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "create_payment_intent",
       "Package" : "Boto3"
     } ]
   }, {
@@ -6519,6 +6770,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "GetPaymentIntent",
+    "AuthorizedActions" : [ {
+      "Name" : "GetPaymentIntent",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "get_payment_intent",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "GetPaymentManager",
     "AuthorizedActions" : [ {
       "Name" : "GetPaymentManager",
@@ -6747,6 +7009,17 @@
     "SDK" : [ {
       "Name" : "bedrock-agentcore",
       "Method" : "ingest_data",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "InitiatePaymentIntent",
+    "AuthorizedActions" : [ {
+      "Name" : "InitiatePaymentIntent",
+      "Service" : "bedrock-agentcore"
+    } ],
+    "SDK" : [ {
+      "Name" : "bedrock-agentcore",
+      "Method" : "initiate_payment_intent",
       "Package" : "Boto3"
     } ]
   }, {
@@ -7467,6 +7740,10 @@
     } ]
   }, {
     "Name" : "RotatePaymentConnectorCredentials",
+    "AuthorizedActions" : [ {
+      "Name" : "RotatePaymentConnectorCredentials",
+      "Service" : "bedrock-agentcore"
+    } ],
     "SDK" : [ {
       "Name" : "bedrock-agentcore-control",
       "Method" : "rotate_payment_connector_credentials",
@@ -7717,6 +7994,9 @@
       },
       "Service" : "iam"
     }, {
+      "Name" : "PassWorkloadIdentityTemplate",
+      "Service" : "iam"
+    }, {
       "Name" : "UpdateAgentRuntime",
       "Service" : "bedrock-agentcore"
     } ],
@@ -7834,6 +8114,9 @@
       "Context" : {
         "iam:PassedToService" : [ "bedrock-agentcore.amazonaws.com" ]
       },
+      "Service" : "iam"
+    }, {
+      "Name" : "PassWorkloadIdentityTemplate",
       "Service" : "iam"
     }, {
       "Name" : "UpdateGateway",

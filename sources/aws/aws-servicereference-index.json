@@ -32,12 +32,12 @@
   "service" : "acm",
   "serviceName" : "Certificate Manager",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/acm/acm.json",
-  "modified" : 1792604691
+  "modified" : 1795993312
 }, {
   "service" : "acm-pca",
   "serviceName" : "Private Certificate Authority",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/acm-pca/acm-pca.json",
-  "modified" : 1794373321
+  "modified" : 1796158926
 }, {
   "service" : "aco-automation",
   "serviceName" : "Compute Optimizer Automation",
@@ -62,7 +62,7 @@
   "service" : "agent-registry",
   "serviceName" : "Agent Registry",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/agent-registry/agent-registry.json",
-  "modified" : 1795222922
+  "modified" : 1796158922
 }, {
   "service" : "agentaccess-mcp",
   "serviceName" : "WorkSpaces AgentAccess MCP",
@@ -72,7 +72,7 @@
   "service" : "aidevops",
   "serviceName" : "DevOps Agent",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/aidevops/aidevops.json",
-  "modified" : 1795212123
+  "modified" : 1796245325
 }, {
   "service" : "aiops",
   "serviceName" : "AI Operations",
@@ -102,7 +102,7 @@
   "service" : "amplifygen3",
   "serviceName" : "AmplifyGen3",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/amplifygen3/amplifygen3.json",
-  "modified" : 1795633320
+  "modified" : 1796274122
 }, {
   "service" : "amplifyuibuilder",
   "serviceName" : "Amplify UI Builder",
@@ -137,7 +137,7 @@
   "service" : "appconfig",
   "serviceName" : "AppConfig",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/appconfig/appconfig.json",
-  "modified" : 1792604695
+  "modified" : 1795993313
 }, {
   "service" : "appfabric",
   "serviceName" : "AppFabric",
@@ -192,7 +192,7 @@
   "service" : "appstream",
   "serviceName" : "AppStream 2.0",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/appstream/appstream.json",
-  "modified" : 1795669318
+  "modified" : 1796274120
 }, {
   "service" : "appstudio",
   "serviceName" : "App Studio",
@@ -237,12 +237,12 @@
   "service" : "assurance",
   "serviceName" : "Assurance",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/assurance/assurance.json",
-  "modified" : 1793916126
+  "modified" : 1796158926
 }, {
   "service" : "athena",
   "serviceName" : "Athena",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/athena/athena.json",
-  "modified" : 1794013318
+  "modified" : 1796158925
 }, {
   "service" : "auditmanager",
   "serviceName" : "Audit Manager",
@@ -258,6 +258,11 @@
   "serviceName" : "Auto Scaling",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/autoscaling-plans/autoscaling-plans.json",
   "modified" : 1792604716
+}, {
+  "service" : "aws-catalog",
+  "serviceName" : "Glue Data Catalog",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/aws-catalog/aws-catalog.json",
+  "modified" : 1795975317
 }, {
   "service" : "aws-external-anthropic",
   "serviceName" : "Claude Platform on AWS",
@@ -292,7 +297,12 @@
   "service" : "backup",
   "serviceName" : "Backup",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/backup/backup.json",
-  "modified" : 1792604698
+  "modified" : 1796014917
+}, {
+  "service" : "backup-external",
+  "serviceName" : "Backup External",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/backup-external/backup-external.json",
+  "modified" : 1796101318
 }, {
   "service" : "backup-gateway",
   "serviceName" : "Backup Gateway",
@@ -307,7 +317,7 @@
   "service" : "backup-storage",
   "serviceName" : "Backup Storage",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/backup-storage/backup-storage.json",
-  "modified" : 1792604698
+  "modified" : 1795896114
 }, {
   "service" : "batch",
   "serviceName" : "Batch",
@@ -342,12 +352,12 @@
   "service" : "bedrock",
   "serviceName" : "Bedrock",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/bedrock/bedrock.json",
-  "modified" : 1795755716
+  "modified" : 1796360519
 }, {
   "service" : "bedrock-agentcore",
   "serviceName" : "Bedrock-Agentcore",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/bedrock-agentcore/bedrock-agentcore.json",
-  "modified" : 1795320121
+  "modified" : 1796360524
 }, {
   "service" : "bedrock-mantle",
   "serviceName" : "Bedrock Mantle",
@@ -377,7 +387,7 @@
   "service" : "budgets",
   "serviceName" : "Budget",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/budgets/budgets.json",
-  "modified" : 1794546115
+  "modified" : 1796360517
 }, {
   "service" : "bugbust",
   "serviceName" : "BugBust",
@@ -472,7 +482,7 @@
   "service" : "cloudwatch",
   "serviceName" : "CloudWatch",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/cloudwatch/cloudwatch.json",
-  "modified" : 1795633319
+  "modified" : 1796187719
 }, {
   "service" : "codeartifact",
   "serviceName" : "CodeArtifact",
@@ -587,7 +597,7 @@
   "service" : "connect",
   "serviceName" : "Connect",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/connect/connect.json",
-  "modified" : 1795323715
+  "modified" : 1796014915
 }, {
   "service" : "connect-campaigns",
   "serviceName" : "Connect Outbound Campaigns",
@@ -604,10 +614,15 @@
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/consolidatedbilling/consolidatedbilling.json",
   "modified" : 1792604726
 }, {
+  "service" : "context",
+  "serviceName" : "Context",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/context/context.json",
+  "modified" : 1796360518
+}, {
   "service" : "continuum",
   "serviceName" : "Continuum",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/continuum/continuum.json",
-  "modified" : 1795669319
+  "modified" : 1796360519
 }, {
   "service" : "controlcatalog",
   "serviceName" : "Control Catalog",
@@ -623,6 +638,11 @@
   "serviceName" : "Cost Optimization Hub",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/cost-optimization-hub/cost-optimization-hub.json",
   "modified" : 1792604728
+}, {
+  "service" : "credentialbroker",
+  "serviceName" : "CredentialBroker",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/credentialbroker/credentialbroker.json",
+  "modified" : 1796000516
 }, {
   "service" : "cur",
   "serviceName" : "Cost and Usage Report",
@@ -717,7 +737,7 @@
   "service" : "drs",
   "serviceName" : "DRS",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/drs/drs.json",
-  "modified" : 1795323718
+  "modified" : 1796083319
 }, {
   "service" : "ds",
   "serviceName" : "Directory Service",
@@ -747,7 +767,7 @@
   "service" : "ec2",
   "serviceName" : "EC2",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/ec2/ec2.json",
-  "modified" : 1794949324
+  "modified" : 1796274125
 }, {
   "service" : "ec2-instance-connect",
   "serviceName" : "EC2 Instance Connect",
@@ -767,7 +787,7 @@
   "service" : "ecr-public",
   "serviceName" : "Elastic Container Registry Public",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/ecr-public/ecr-public.json",
-  "modified" : 1792604701
+  "modified" : 1796187719
 }, {
   "service" : "ecs",
   "serviceName" : "Elastic Container Service",
@@ -782,7 +802,7 @@
   "service" : "eks",
   "serviceName" : "EKS",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/eks/eks.json",
-  "modified" : 1792604692
+  "modified" : 1796140922
 }, {
   "service" : "eks-auth",
   "serviceName" : "EKS Auth",
@@ -807,7 +827,12 @@
   "service" : "elasticfilesystem",
   "serviceName" : "EFS",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/elasticfilesystem/elasticfilesystem.json",
-  "modified" : 1792604712
+  "modified" : 1796000520
+}, {
+  "service" : "elasticfilesystem-endpoint",
+  "serviceName" : "EFS Endpoint",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/elasticfilesystem-endpoint/elasticfilesystem-endpoint.json",
+  "modified" : 1795986114
 }, {
   "service" : "elasticloadbalancing",
   "serviceName" : "ELB",
@@ -817,7 +842,7 @@
   "service" : "elasticmapreduce",
   "serviceName" : "EMR",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/elasticmapreduce/elasticmapreduce.json",
-  "modified" : 1794459717
+  "modified" : 1796000517
 }, {
   "service" : "elastictranscoder",
   "serviceName" : "Elastic Transcoder",
@@ -895,9 +920,9 @@
   "modified" : 1792604731
 }, {
   "service" : "finops-agent",
-  "serviceName" : "FinOps Agent",
+  "serviceName" : "Ops Agent for FinOps",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/finops-agent/finops-agent.json",
-  "modified" : 1795460518
+  "modified" : 1796241718
 }, {
   "service" : "finspace",
   "serviceName" : "FinSpace",
@@ -992,7 +1017,7 @@
   "service" : "glue",
   "serviceName" : "Glue",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/glue/glue.json",
-  "modified" : 1795212119
+  "modified" : 1796000520
 }, {
   "service" : "grafana",
   "serviceName" : "Managed Grafana",
@@ -1003,6 +1028,11 @@
   "serviceName" : "IoT Greengrass",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/greengrass/greengrass.json",
   "modified" : 1792604696
+}, {
+  "service" : "greenlight",
+  "serviceName" : "Greenlight",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/greenlight/greenlight.json",
+  "modified" : 1796151726
 }, {
   "service" : "groundstation",
   "serviceName" : "Ground Station",
@@ -1042,7 +1072,7 @@
   "service" : "iam",
   "serviceName" : "IAM",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/iam/iam.json",
-  "modified" : 1795136521
+  "modified" : 1796158925
 }, {
   "service" : "identity-sync",
   "serviceName" : "Identity Sync",
@@ -1212,7 +1242,7 @@
   "service" : "kinesisanalytics",
   "serviceName" : "Kinesis Analytics",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/kinesisanalytics/kinesisanalytics.json",
-  "modified" : 1795669325
+  "modified" : 1796274127
 }, {
   "service" : "kinesisvideo",
   "serviceName" : "Kinesis Video Streams",
@@ -1227,7 +1257,7 @@
   "service" : "lakeformation",
   "serviceName" : "Lake Formation",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/lakeformation/lakeformation.json",
-  "modified" : 1794358922
+  "modified" : 1796101323
 }, {
   "service" : "lambda",
   "serviceName" : "Lambda",
@@ -1257,7 +1287,7 @@
   "service" : "license-manager-user-subscriptions",
   "serviceName" : "License Manager User Subscriptions",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/license-manager-user-subscriptions/license-manager-user-subscriptions.json",
-  "modified" : 1792604711
+  "modified" : 1795928517
 }, {
   "service" : "lightsail",
   "serviceName" : "Lightsail",
@@ -1417,7 +1447,7 @@
   "service" : "mpa",
   "serviceName" : "Multi-party approval",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/mpa/mpa.json",
-  "modified" : 1794200519
+  "modified" : 1796187723
 }, {
   "service" : "mq",
   "serviceName" : "MQ",
@@ -1437,7 +1467,7 @@
   "service" : "network-firewall",
   "serviceName" : "Network Firewall",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/network-firewall/network-firewall.json",
-  "modified" : 1794877315
+  "modified" : 1796274120
 }, {
   "service" : "network-security-director",
   "serviceName" : "Network Security Director",
@@ -1457,7 +1487,7 @@
   "service" : "networkmanager",
   "serviceName" : "Network Manager",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/networkmanager/networkmanager.json",
-  "modified" : 1795042919
+  "modified" : 1796245320
 }, {
   "service" : "networkmanager-chat",
   "serviceName" : "Network Manager Chat",
@@ -1557,7 +1587,7 @@
   "service" : "partnercentral",
   "serviceName" : "Partner Central",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/partnercentral/partnercentral.json",
-  "modified" : 1795618626
+  "modified" : 1796360521
 }, {
   "service" : "partnercentral-account-management",
   "serviceName" : "Partner central account management",
@@ -1572,7 +1602,7 @@
   "service" : "payments",
   "serviceName" : "Payments",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/payments/payments.json",
-  "modified" : 1795669319
+  "modified" : 1796083318
 }, {
   "service" : "pca-connector-ad",
   "serviceName" : "Private CA Connector for Active Directory",
@@ -1627,12 +1657,12 @@
   "service" : "profile",
   "serviceName" : "Profile",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/profile/profile.json",
-  "modified" : 1793509312
+  "modified" : 1796029316
 }, {
   "service" : "proton",
   "serviceName" : "Proton",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/proton/proton.json",
-  "modified" : 1792604714
+  "modified" : 1796274123
 }, {
   "service" : "purchase-orders",
   "serviceName" : "Purchase Orders",
@@ -1682,7 +1712,7 @@
   "service" : "rds",
   "serviceName" : "RDS",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/rds/rds.json",
-  "modified" : 1795651317
+  "modified" : 1796274118
 }, {
   "service" : "rds-data",
   "serviceName" : "RDS Data API",
@@ -1697,7 +1727,7 @@
   "service" : "redshift",
   "serviceName" : "Redshift",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/redshift/redshift.json",
-  "modified" : 1795550522
+  "modified" : 1796187718
 }, {
   "service" : "redshift-data",
   "serviceName" : "Redshift Data API",
@@ -1707,7 +1737,7 @@
   "service" : "redshift-serverless",
   "serviceName" : "Redshift Serverless",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/redshift-serverless/redshift-serverless.json",
-  "modified" : 1792604735
+  "modified" : 1796187724
 }, {
   "service" : "refactor-spaces",
   "serviceName" : "Migration Hub Refactor Spaces",
@@ -1817,7 +1847,7 @@
   "service" : "s3",
   "serviceName" : "S3",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/s3/s3.json",
-  "modified" : 1792604714
+  "modified" : 1795993316
 }, {
   "service" : "s3-object-lambda",
   "serviceName" : "S3 Object Lambda",
@@ -1837,12 +1867,17 @@
   "service" : "s3files",
   "serviceName" : "S3 Files",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/s3files/s3files.json",
-  "modified" : 1792604685
+  "modified" : 1796000515
+}, {
+  "service" : "s3files-endpoint",
+  "serviceName" : "S3 Files Endpoint",
+  "url" : "https://servicereference.us-east-1.amazonaws.com/v1/s3files-endpoint/s3files-endpoint.json",
+  "modified" : 1795986113
 }, {
   "service" : "s3tables",
   "serviceName" : "S3 Tables",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/s3tables/s3tables.json",
-  "modified" : 1795136524
+  "modified" : 1796000524
 }, {
   "service" : "s3vectors",
   "serviceName" : "S3 Vectors",
@@ -1852,7 +1887,7 @@
   "service" : "sagemaker",
   "serviceName" : "SageMaker",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/sagemaker/sagemaker.json",
-  "modified" : 1795237317
+  "modified" : 1796029321
 }, {
   "service" : "sagemaker-data-science-assistant",
   "serviceName" : "SageMakerDataScienceAssistant",
@@ -1967,7 +2002,7 @@
   "service" : "signin",
   "serviceName" : "Signin",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/signin/signin.json",
-  "modified" : 1795230117
+  "modified" : 1796162518
 }, {
   "service" : "simspaceweaver",
   "serviceName" : "SimSpace Weaver",
@@ -2082,7 +2117,7 @@
   "service" : "sts",
   "serviceName" : "STS",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/sts/sts.json",
-  "modified" : 1795136520
+  "modified" : 1796158925
 }, {
   "service" : "support",
   "serviceName" : "Support",
@@ -2307,7 +2342,7 @@
   "service" : "workspaces",
   "serviceName" : "WorkSpaces",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/workspaces/workspaces.json",
-  "modified" : 1794942123
+  "modified" : 1796184124
 }, {
   "service" : "workspaces-instances",
   "serviceName" : "WorkSpaces Managed Instances",

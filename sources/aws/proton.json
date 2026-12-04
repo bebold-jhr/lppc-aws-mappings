@@ -1994,7 +1994,6 @@
     "Name" : "UpdateTemplateSyncConfig",
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2167,9 +2166,6 @@
     }, {
       "Name" : "PassConnection",
       "Service" : "codestar-connections"
-    }, {
-      "Name" : "TagResource",
-      "Service" : "proton"
     } ],
     "SDK" : [ {
       "Name" : "proton",
@@ -3044,10 +3040,6 @@
     } ]
   }, {
     "Name" : "UpdateTemplateSyncConfig",
-    "AuthorizedActions" : [ {
-      "Name" : "UpdateTemplateSyncConfig",
-      "Service" : "proton"
-    } ],
     "SDK" : [ {
       "Name" : "proton",
       "Method" : "update_template_sync_config",

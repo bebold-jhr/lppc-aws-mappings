@@ -1427,6 +1427,10 @@
       "Name" : "appconfig",
       "Method" : "get_configuration",
       "Package" : "Boto3"
+    }, {
+      "Name" : "appconfigcloudextension",
+      "Method" : "get_configuration",
+      "Package" : "Boto3"
     } ]
   }, {
     "Name" : "GetConfigurationProfile",
@@ -1514,6 +1518,13 @@
     "SDK" : [ {
       "Name" : "appconfig",
       "Method" : "get_extension_association",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetFlag",
+    "SDK" : [ {
+      "Name" : "appconfigcloudextension",
+      "Method" : "get_flag",
       "Package" : "Boto3"
     } ]
   }, {

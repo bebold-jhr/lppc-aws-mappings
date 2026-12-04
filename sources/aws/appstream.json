@@ -653,6 +653,7 @@
     "Name" : "DeleteThemeForStack",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1611,6 +1612,7 @@
     "Name" : "UpdateThemeForStack",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1745,6 +1747,12 @@
     "AuthorizedActions" : [ {
       "Name" : "CreateAppBlockBuilder",
       "Service" : "appstream"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "appstream.amazonaws.com" ]
+      },
+      "Service" : "iam"
     }, {
       "Name" : "TagResource",
       "Service" : "appstream"
@@ -2070,6 +2078,10 @@
     } ]
   }, {
     "Name" : "DeleteThemeForStack",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteThemeForStack",
+      "Service" : "appstream"
+    } ],
     "SDK" : [ {
       "Name" : "appstream",
       "Method" : "delete_theme_for_stack",
@@ -2658,6 +2670,10 @@
     } ]
   }, {
     "Name" : "UpdateThemeForStack",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateThemeForStack",
+      "Service" : "appstream"
+    } ],
     "SDK" : [ {
       "Name" : "appstream",
       "Method" : "update_theme_for_stack",

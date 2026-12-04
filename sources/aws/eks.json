@@ -1703,6 +1703,9 @@
       },
       "Service" : "iam"
     }, {
+      "Name" : "PassWorkloadIdentityTemplate",
+      "Service" : "iam"
+    }, {
       "Name" : "TagResource",
       "Service" : "eks"
     } ],
@@ -2353,6 +2356,9 @@
       "Context" : {
         "iam:PassedToService" : [ "pods.eks.amazonaws.com" ]
       },
+      "Service" : "iam"
+    }, {
+      "Name" : "PassWorkloadIdentityTemplate",
       "Service" : "iam"
     }, {
       "Name" : "UpdatePodIdentityAssociation",

@@ -161,6 +161,36 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "DeleteMemberCertificate",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteMemberCertificateAuthority",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DescribeAcmeAccount",
     "Annotations" : {
       "Properties" : {
@@ -321,6 +351,34 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "GetInventoryConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetInventoryInsights",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ImportCertificate",
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
@@ -441,6 +499,48 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "ListInventoryFindings",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListInventoryRelatedResources",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListInventoryUsages",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ListTagsForCertificate",
     "Annotations" : {
       "Properties" : {
@@ -499,6 +599,20 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "PutInventoryConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "RemoveTagsFromCertificate",
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
@@ -536,6 +650,21 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "RenewMemberCertificate",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "RequestCertificate",
     "ActionConditionKeys" : [ "acm:CertificateAuthority", "acm:CertificateKeyPairOrigin", "acm:CertificateTransparencyLogging", "acm:DomainNames", "acm:Export", "acm:KeyAlgorithm", "acm:ValidationMethod", "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
@@ -568,6 +697,21 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "RestoreMemberCertificateAuthority",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "RevokeAcmeAccount",
@@ -625,6 +769,36 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "RevokeMemberCertificate",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "RevokeMemberIssuedCertificate",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "SearchCertificates",
     "Annotations" : {
       "Properties" : {
@@ -638,6 +812,20 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "SearchInventory",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "TagResource",
@@ -764,6 +952,36 @@
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
     }
+  }, {
+    "Name" : "UpdateMemberCertificateAuthority",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateMemberCertificateOptions",
+    "ActionConditionKeys" : [ "acm:MemberAccountId", "acm:MemberRegion", "acm:MemberResourceArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
   } ],
   "ConditionKeys" : [ {
     "Name" : "acm:CertificateAuthority",
@@ -783,6 +1001,15 @@
   }, {
     "Name" : "acm:KeyAlgorithm",
     "Types" : [ "String" ]
+  }, {
+    "Name" : "acm:MemberAccountId",
+    "Types" : [ "String" ]
+  }, {
+    "Name" : "acm:MemberRegion",
+    "Types" : [ "String" ]
+  }, {
+    "Name" : "acm:MemberResourceArn",
+    "Types" : [ "ARN" ]
   }, {
     "Name" : "acm:ValidationMethod",
     "Types" : [ "String" ]
@@ -858,6 +1085,20 @@
     "SDK" : [ {
       "Name" : "acm",
       "Method" : "delete_certificate",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteMemberCertificate",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "delete_member_certificate",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteMemberCertificateAuthority",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "delete_member_certificate_authority",
       "Package" : "Boto3"
     } ]
   }, {
@@ -940,6 +1181,20 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "GetInventoryConfiguration",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "get_inventory_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetInventoryInsights",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "get_inventory_insights",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ImportCertificate",
     "AuthorizedActions" : [ {
       "Name" : "AddTagsToCertificate",
@@ -1004,6 +1259,27 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "ListInventoryFindings",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "list_inventory_findings",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListInventoryRelatedResources",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "list_inventory_related_resources",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListInventoryUsages",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "list_inventory_usages",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ListTagsForCertificate",
     "AuthorizedActions" : [ {
       "Name" : "ListTagsForCertificate",
@@ -1037,6 +1313,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "PutInventoryConfiguration",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "put_inventory_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "RemoveTagsFromCertificate",
     "AuthorizedActions" : [ {
       "Name" : "RemoveTagsFromCertificate",
@@ -1056,6 +1339,13 @@
     "SDK" : [ {
       "Name" : "acm",
       "Method" : "renew_certificate",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RenewMemberCertificate",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "renew_member_certificate",
       "Package" : "Boto3"
     } ]
   }, {
@@ -1084,6 +1374,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "RestoreMemberCertificateAuthority",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "restore_member_certificate_authority",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "RevokeAcmeAccount",
     "SDK" : [ {
       "Name" : "acm",
@@ -1109,6 +1406,20 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "RevokeMemberCertificate",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "revoke_member_certificate",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RevokeMemberIssuedCertificate",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "revoke_member_issued_certificate",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "SearchCertificates",
     "AuthorizedActions" : [ {
       "Name" : "SearchCertificates",
@@ -1117,6 +1428,13 @@
     "SDK" : [ {
       "Name" : "acm",
       "Method" : "search_certificates",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "SearchInventory",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "search_inventory",
       "Package" : "Boto3"
     } ]
   }, {
@@ -1164,6 +1482,20 @@
     "SDK" : [ {
       "Name" : "acm",
       "Method" : "update_certificate_options",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateMemberCertificateAuthority",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "update_member_certificate_authority",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateMemberCertificateOptions",
+    "SDK" : [ {
+      "Name" : "acm",
+      "Method" : "update_member_certificate_options",
       "Package" : "Boto3"
     } ]
   } ],

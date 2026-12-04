@@ -254,6 +254,7 @@
     "ActionConditionKeys" : [ "aws:ResourceTag/${TagKey}", "partnercentral:Catalog", "partnercentral:ChannelContractType" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -3956,6 +3957,10 @@
     } ]
   }, {
     "Name" : "CancelChannelContract",
+    "AuthorizedActions" : [ {
+      "Name" : "CancelChannelContract",
+      "Service" : "partnercentral"
+    } ],
     "SDK" : [ {
       "Name" : "partnercentral-channel",
       "Method" : "cancel_channel_contract",

@@ -74,6 +74,7 @@
     "Name" : "CancelRecoveryPlanExecution",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1243,6 +1244,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "RebindSourceServer",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "SourceServerResource"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ReorderRecoveryPlanSteps",
     "Annotations" : {
       "Properties" : {
@@ -1416,6 +1434,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1980,6 +1999,10 @@
     } ]
   }, {
     "Name" : "CancelRecoveryPlanExecution",
+    "AuthorizedActions" : [ {
+      "Name" : "CancelRecoveryPlanExecution",
+      "Service" : "drs"
+    } ],
     "SDK" : [ {
       "Name" : "drs",
       "Method" : "cancel_recovery_plan_execution",
@@ -2526,6 +2549,13 @@
     } ]
   }, {
     "Name" : "StartFailbackLaunch",
+    "AuthorizedActions" : [ {
+      "Name" : "StartFailbackLaunch",
+      "Service" : "drs"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "drs"
+    } ],
     "SDK" : [ {
       "Name" : "drs",
       "Method" : "start_failback_launch",

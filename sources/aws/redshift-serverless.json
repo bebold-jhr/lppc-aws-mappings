@@ -93,6 +93,25 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "CreateRoleAssociation",
+    "ActionConditionKeys" : [ "redshift-serverless:roleType" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "expressConfiguration"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "CreateScheduledAction",
     "Annotations" : {
       "Properties" : {
@@ -184,6 +203,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "DbConnect",
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "expressConfiguration"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DeleteCustomDomainAssociation",
     "Annotations" : {
       "Properties" : {
@@ -248,6 +284,25 @@
         "IsWrite" : true
       }
     },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteRoleAssociation",
+    "ActionConditionKeys" : [ "redshift-serverless:roleType" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "expressConfiguration"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -359,6 +414,8 @@
       }
     },
     "Resources" : [ {
+      "Name" : "expressConfiguration"
+    }, {
       "Name" : "workgroup"
     } ],
     "SupportedBy" : {
@@ -397,6 +454,21 @@
     "Resources" : [ {
       "Name" : "endpointAccess"
     } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetExpressConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -742,6 +814,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "ListRoleAssociations",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "expressConfiguration"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ListScheduledActions",
     "Annotations" : {
       "Properties" : {
@@ -820,6 +910,8 @@
       }
     },
     "Resources" : [ {
+      "Name" : "expressConfiguration"
+    }, {
       "Name" : "namespace"
     }, {
       "Name" : "workgroup"
@@ -977,6 +1069,8 @@
       }
     },
     "Resources" : [ {
+      "Name" : "expressConfiguration"
+    }, {
       "Name" : "namespace"
     }, {
       "Name" : "recoveryPoint"
@@ -1002,6 +1096,8 @@
       }
     },
     "Resources" : [ {
+      "Name" : "expressConfiguration"
+    }, {
       "Name" : "namespace"
     }, {
       "Name" : "recoveryPoint"
@@ -1063,6 +1159,21 @@
     "Resources" : [ {
       "Name" : "endpointAccess"
     } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateExpressConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -1207,6 +1318,9 @@
     "Name" : "redshift-serverless:recoveryPointId",
     "Types" : [ "String" ]
   }, {
+    "Name" : "redshift-serverless:roleType",
+    "Types" : [ "String" ]
+  }, {
     "Name" : "redshift-serverless:snapshotId",
     "Types" : [ "String" ]
   }, {
@@ -1281,6 +1395,17 @@
     "SDK" : [ {
       "Name" : "redshift-serverless",
       "Method" : "create_reservation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateRoleAssociation",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateRoleAssociation",
+      "Service" : "redshift-serverless"
+    } ],
+    "SDK" : [ {
+      "Name" : "redshift-serverless",
+      "Method" : "create_role_association",
       "Package" : "Boto3"
     } ]
   }, {
@@ -1398,6 +1523,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "DeleteRoleAssociation",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteRoleAssociation",
+      "Service" : "redshift-serverless"
+    } ],
+    "SDK" : [ {
+      "Name" : "redshift-serverless",
+      "Method" : "delete_role_association",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "DeleteScheduledAction",
     "AuthorizedActions" : [ {
       "Name" : "DeleteScheduledAction",
@@ -1483,6 +1619,17 @@
     "SDK" : [ {
       "Name" : "redshift-serverless",
       "Method" : "get_endpoint_access",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetExpressConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "GetExpressConfiguration",
+      "Service" : "redshift-serverless"
+    } ],
+    "SDK" : [ {
+      "Name" : "redshift-serverless",
+      "Method" : "get_express_configuration",
       "Package" : "Boto3"
     } ]
   }, {
@@ -1695,6 +1842,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "ListRoleAssociations",
+    "AuthorizedActions" : [ {
+      "Name" : "ListRoleAssociations",
+      "Service" : "redshift-serverless"
+    } ],
+    "SDK" : [ {
+      "Name" : "redshift-serverless",
+      "Method" : "list_role_associations",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ListScheduledActions",
     "AuthorizedActions" : [ {
       "Name" : "ListScheduledActions",
@@ -1882,6 +2040,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "UpdateExpressConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateExpressConfiguration",
+      "Service" : "redshift-serverless"
+    } ],
+    "SDK" : [ {
+      "Name" : "redshift-serverless",
+      "Method" : "update_express_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "UpdateLakehouseConfiguration",
     "AuthorizedActions" : [ {
       "Name" : "AssociateDataShareConsumer",
@@ -1992,6 +2161,10 @@
   "Resources" : [ {
     "Name" : "endpointAccess",
     "ARNFormats" : [ "arn:${Partition}:redshift-serverless:${Region}:${Account}:managedvpcendpoint/${EndpointAccessId}" ]
+  }, {
+    "Name" : "expressConfiguration",
+    "ARNFormats" : [ "arn:${Partition}:redshift-serverless:${Region}:${Account}:workgroup/express/express-default" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "managed-workgroup",
     "ARNFormats" : [ "arn:${Partition}:redshift-serverless:${Region}:${Account}:managed-workgroup/${ManagedWorkgroupName}" ]
