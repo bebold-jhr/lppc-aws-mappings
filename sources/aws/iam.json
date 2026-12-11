@@ -3,6 +3,7 @@
   "ServiceName" : "IAM",
   "Actions" : [ {
     "Name" : "AcceptDelegationRequest",
+    "ActionConditionKeys" : [ "iam:DelegationRequestOwner" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -75,6 +76,7 @@
     }
   }, {
     "Name" : "AssociateDelegationRequest",
+    "ActionConditionKeys" : [ "iam:DelegationRequestOwner" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -479,8 +481,8 @@
       "Name" : "workload-identity-provider"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "CreateWorkloadIdentityProviderOutboundSigner",
@@ -674,6 +676,7 @@
     }
   }, {
     "Name" : "DeleteOpenIDConnectProvider",
+    "ActionConditionKeys" : [ "iam:ResourceIdentityCenterInstanceArn", "iam:ResourceIdentityProviderIssuers" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -785,6 +788,7 @@
     }
   }, {
     "Name" : "DeleteSAMLProvider",
+    "ActionConditionKeys" : [ "iam:ResourceIdentityCenterInstanceArn", "iam:ResourceIdentityProviderIssuers" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -1132,8 +1136,8 @@
       }
     },
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "DisableOrganizationsRootCredentialsManagement",
@@ -1247,8 +1251,8 @@
       }
     },
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "EnableOrganizationsRootCredentialsManagement",
@@ -1545,6 +1549,7 @@
     }
   }, {
     "Name" : "GetDelegationRequest",
+    "ActionConditionKeys" : [ "iam:DelegationRequestOwner" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -2766,8 +2771,8 @@
       }
     },
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "ListWorkloadIdentityTemplateTags",
@@ -2994,6 +2999,7 @@
     }
   }, {
     "Name" : "RejectDelegationRequest",
+    "ActionConditionKeys" : [ "iam:DelegationRequestOwner" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -3103,6 +3109,7 @@
     }
   }, {
     "Name" : "SendDelegationToken",
+    "ActionConditionKeys" : [ "iam:DelegationRequestOwner" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -3676,6 +3683,25 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "UpdateDelegationRequest",
+    "ActionConditionKeys" : [ "iam:DelegationRequestOwner" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "delegation-request"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "UpdateGroup",
@@ -6287,6 +6313,10 @@
     } ]
   }, {
     "Name" : "UpdateDelegationRequest",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateDelegationRequest",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam",
       "Method" : "update_delegation_request",
@@ -6480,8 +6510,7 @@
     "ARNFormats" : [ "arn:${Partition}:iam::${Account}:assumed-role/${RoleName}/${RoleSessionName}" ]
   }, {
     "Name" : "delegation-request",
-    "ARNFormats" : [ "arn:${Partition}:iam::${Account}:delegation-request/${DelegationRequestId}" ],
-    "ConditionKeys" : [ "iam:DelegationRequestOwner" ]
+    "ARNFormats" : [ "arn:${Partition}:iam::${Account}:delegation-request/${DelegationRequestId}" ]
   }, {
     "Name" : "federated-user",
     "ARNFormats" : [ "arn:${Partition}:iam::${Account}:federated-user/${UserName}" ]

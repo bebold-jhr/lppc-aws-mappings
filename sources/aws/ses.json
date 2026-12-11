@@ -614,7 +614,7 @@
     }
   }, {
     "Name" : "CreateTenantResourceAssociation",
-    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "ses:ApiVersion" ],
+    "ActionConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ses:ApiVersion" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -2745,6 +2745,8 @@
     }, {
       "Name" : "mailmanager-traffic-policy"
     }, {
+      "Name" : "multi-region-endpoint"
+    }, {
       "Name" : "template"
     }, {
       "Name" : "tenant"
@@ -2864,8 +2866,8 @@
       }
     },
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "PutAccountDetails",
@@ -3777,6 +3779,8 @@
     }, {
       "Name" : "mailmanager-traffic-policy"
     }, {
+      "Name" : "multi-region-endpoint"
+    }, {
       "Name" : "template"
     }, {
       "Name" : "tenant"
@@ -3860,6 +3864,8 @@
       "Name" : "mailmanager-smtp-relay"
     }, {
       "Name" : "mailmanager-traffic-policy"
+    }, {
+      "Name" : "multi-region-endpoint"
     }, {
       "Name" : "template"
     }, {
@@ -7283,7 +7289,8 @@
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "multi-region-endpoint",
-    "ARNFormats" : [ "arn:${Partition}:ses:${Region}:${Account}:multi-region-endpoint/${EndpointName}" ]
+    "ARNFormats" : [ "arn:${Partition}:ses:${Region}:${Account}:multi-region-endpoint/${EndpointName}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "reputation-policy",
     "ARNFormats" : [ "arn:${Partition}:ses:${Region}:aws:reputation-policy/${ReputationPolicyName}" ]

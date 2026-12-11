@@ -168,7 +168,7 @@
     }
   }, {
     "Name" : "CreateStackInstances",
-    "ActionConditionKeys" : [ "aws:TagKeys", "cloudformation:TargetRegion" ],
+    "ActionConditionKeys" : [ "cloudformation:TargetRegion" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -375,6 +375,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "DeleteTypePolicy",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : true,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "type"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "DeregisterType",
@@ -957,6 +975,24 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "GetTypePolicy",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "type"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ImportStacksToStackSet",
     "Annotations" : {
       "Properties" : {
@@ -1382,6 +1418,24 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "PutTypePolicy",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : true,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "type"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "RecordHandlerProgress",
     "Annotations" : {
       "Properties" : {
@@ -1444,8 +1498,8 @@
       "Name" : "stack"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "RollbackStack",
@@ -1481,8 +1535,8 @@
       "Name" : "stack"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "SetStackPolicy",
@@ -2113,6 +2167,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "DeleteTypePolicy",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteTypePolicy",
+      "Service" : "cloudformation"
+    } ],
+    "SDK" : [ {
+      "Name" : "cloudformation",
+      "Method" : "delete_type_policy",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "DeregisterType",
     "AuthorizedActions" : [ {
       "Name" : "DeregisterType",
@@ -2505,6 +2570,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "GetTypePolicy",
+    "AuthorizedActions" : [ {
+      "Name" : "GetTypePolicy",
+      "Service" : "cloudformation"
+    } ],
+    "SDK" : [ {
+      "Name" : "cloudformation",
+      "Method" : "get_type_policy",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ImportStacksToStackSet",
     "AuthorizedActions" : [ {
       "Name" : "ImportStacksToStackSet",
@@ -2786,6 +2862,17 @@
     "SDK" : [ {
       "Name" : "cloudformation",
       "Method" : "publish_type",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutTypePolicy",
+    "AuthorizedActions" : [ {
+      "Name" : "PutTypePolicy",
+      "Service" : "cloudformation"
+    } ],
+    "SDK" : [ {
+      "Name" : "cloudformation",
+      "Method" : "put_type_policy",
       "Package" : "Boto3"
     } ]
   }, {

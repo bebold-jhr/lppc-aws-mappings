@@ -56,6 +56,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "CreateClusterFromSource",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "Cluster"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "CreateStream",
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
@@ -539,6 +557,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "UpdateClusterRecoveryConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "Cluster"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "UpdateStream",
     "Annotations" : {
       "Properties" : {
@@ -584,6 +620,9 @@
       "Name" : "CreateCluster",
       "Service" : "dsql"
     }, {
+      "Name" : "CreateClusterFromSource",
+      "Service" : "dsql"
+    }, {
       "Name" : "DeleteClusterPolicy",
       "Service" : "dsql"
     }, {
@@ -597,6 +636,9 @@
       "Service" : "dsql"
     }, {
       "Name" : "TagResource",
+      "Service" : "dsql"
+    }, {
+      "Name" : "UpdateClusterRecoveryConfiguration",
       "Service" : "dsql"
     } ],
     "SDK" : [ {
@@ -789,6 +831,9 @@
       "Service" : "dsql"
     }, {
       "Name" : "UpdateCluster",
+      "Service" : "dsql"
+    }, {
+      "Name" : "UpdateClusterRecoveryConfiguration",
       "Service" : "dsql"
     } ],
     "SDK" : [ {

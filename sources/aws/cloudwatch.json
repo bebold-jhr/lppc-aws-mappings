@@ -209,20 +209,6 @@
       "IAM Action Last Accessed" : false
     }
   }, {
-    "Name" : "CreateIngestionEndpoint",
-    "Annotations" : {
-      "Properties" : {
-        "IsList" : false,
-        "IsPermissionManagement" : false,
-        "IsTaggingOnly" : false,
-        "IsWrite" : true
-      }
-    },
-    "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
-    }
-  }, {
     "Name" : "CreateIntegration",
     "ActionConditionKeys" : [ "cloudwatch:HasAccessGrant" ],
     "Annotations" : {
@@ -630,23 +616,6 @@
       "IAM Action Last Accessed" : false
     }
   }, {
-    "Name" : "DeleteIngestionEndpoint",
-    "Annotations" : {
-      "Properties" : {
-        "IsList" : false,
-        "IsPermissionManagement" : false,
-        "IsTaggingOnly" : false,
-        "IsWrite" : true
-      }
-    },
-    "Resources" : [ {
-      "Name" : "ingestion-endpoint"
-    } ],
-    "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
-    }
-  }, {
     "Name" : "DeleteInsightRules",
     "Annotations" : {
       "Properties" : {
@@ -718,7 +687,7 @@
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "DeleteMetricStream",
@@ -1342,23 +1311,6 @@
       "IAM Action Last Accessed" : false
     }
   }, {
-    "Name" : "GetIngestionEndpoint",
-    "Annotations" : {
-      "Properties" : {
-        "IsList" : false,
-        "IsPermissionManagement" : false,
-        "IsTaggingOnly" : false,
-        "IsWrite" : false
-      }
-    },
-    "Resources" : [ {
-      "Name" : "ingestion-endpoint"
-    } ],
-    "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
-    }
-  }, {
     "Name" : "GetInsightRuleReport",
     "Annotations" : {
       "Properties" : {
@@ -1466,7 +1418,7 @@
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "GetMetricStatistics",
@@ -2082,20 +2034,6 @@
       "IAM Action Last Accessed" : false
     }
   }, {
-    "Name" : "ListIngestionEndpoints",
-    "Annotations" : {
-      "Properties" : {
-        "IsList" : true,
-        "IsPermissionManagement" : false,
-        "IsTaggingOnly" : false,
-        "IsWrite" : false
-      }
-    },
-    "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
-    }
-  }, {
     "Name" : "ListIntegrationTargets",
     "ActionConditionKeys" : [ "cloudwatch:HasAccessGrant" ],
     "Annotations" : {
@@ -2174,7 +2112,7 @@
     },
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "ListMetricStreams",
@@ -3254,23 +3192,6 @@
     },
     "Resources" : [ {
       "Name" : "experiment"
-    } ],
-    "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
-    }
-  }, {
-    "Name" : "UpdateIngestionEndpoint",
-    "Annotations" : {
-      "Properties" : {
-        "IsList" : false,
-        "IsPermissionManagement" : false,
-        "IsTaggingOnly" : false,
-        "IsWrite" : true
-      }
-    },
-    "Resources" : [ {
-      "Name" : "ingestion-endpoint"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -5317,10 +5238,6 @@
   }, {
     "Name" : "experiment",
     "ARNFormats" : [ "arn:${Partition}:cloudwatch:${Region}:${Account}:experiment/${ExperimentId}" ],
-    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
-  }, {
-    "Name" : "ingestion-endpoint",
-    "ARNFormats" : [ "arn:${Partition}:cloudwatch:${Region}:${Account}:ingestion-endpoint/${IngestionEndpointName}/${IngestionEndpointId}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "insight-rule",

@@ -6664,6 +6664,9 @@
   }, {
     "Name" : "CreateAutomatedReasoningPolicyTestCase",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "CreateAutomatedReasoningPolicyTestCase",
       "Service" : "bedrock"
     } ],
@@ -8338,6 +8341,9 @@
   }, {
     "Name" : "GetProjectDataRetentionStorage",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "GetProjectDataRetentionStorage",
       "Service" : "bedrock"
     } ],

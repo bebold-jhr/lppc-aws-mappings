@@ -57,6 +57,7 @@
     "Name" : "CancelGradualRollout",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1344,6 +1345,7 @@
     "Name" : "RotateIdentityProviderSecret",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1606,6 +1608,10 @@
     } ]
   }, {
     "Name" : "CancelGradualRollout",
+    "AuthorizedActions" : [ {
+      "Name" : "CancelGradualRollout",
+      "Service" : "amplifygen3"
+    } ],
     "SDK" : [ {
       "Name" : "amplifygen3",
       "Method" : "cancel_gradual_rollout",
@@ -2408,6 +2414,10 @@
     } ]
   }, {
     "Name" : "RotateIdentityProviderSecret",
+    "AuthorizedActions" : [ {
+      "Name" : "RotateIdentityProviderSecret",
+      "Service" : "amplifygen3"
+    } ],
     "SDK" : [ {
       "Name" : "amplifygen3",
       "Method" : "rotate_identity_provider_secret",

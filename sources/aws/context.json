@@ -880,6 +880,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1280,6 +1281,9 @@
       "Name" : "CreateAgentContext",
       "Service" : "context"
     }, {
+      "Name" : "PassConnection",
+      "Service" : "context"
+    }, {
       "Name" : "TagResource",
       "Service" : "context"
     } ],
@@ -1304,6 +1308,12 @@
     "AuthorizedActions" : [ {
       "Name" : "CreateConnection",
       "Service" : "context"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "bedrock.amazonaws.com", "context.amazonaws.com", "glue.amazonaws.com" ]
+      },
+      "Service" : "iam"
     }, {
       "Name" : "TagResource",
       "Service" : "context"
@@ -1785,6 +1795,12 @@
   }, {
     "Name" : "UpdateConnection",
     "AuthorizedActions" : [ {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "context.amazonaws.com", "glue.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
       "Name" : "UpdateConnection",
       "Service" : "context"
     } ],

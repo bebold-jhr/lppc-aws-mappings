@@ -5690,6 +5690,9 @@
       "Name" : "CreateAgentRuntime",
       "Service" : "bedrock-agentcore"
     }, {
+      "Name" : "CreateAgentRuntimeEndpoint",
+      "Service" : "bedrock-agentcore"
+    }, {
       "Name" : "CreateHarness",
       "Service" : "bedrock-agentcore"
     }, {
@@ -8167,6 +8170,9 @@
     "Name" : "UpdateHarness",
     "AuthorizedActions" : [ {
       "Name" : "CreateAgentRuntime",
+      "Service" : "bedrock-agentcore"
+    }, {
+      "Name" : "CreateAgentRuntimeEndpoint",
       "Service" : "bedrock-agentcore"
     }, {
       "Name" : "GetMemory",

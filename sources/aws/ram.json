@@ -148,8 +148,8 @@
       "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ram:PermissionArn", "ram:PermissionResourceType", "ram:ResourceTag/${TagKey}" ]
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "DeletePermission",
@@ -287,8 +287,8 @@
       "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ram:PermissionArn", "ram:PermissionResourceType", "ram:ResourceTag/${TagKey}" ]
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "GetPermission",
@@ -594,8 +594,8 @@
       "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ram:PermissionArn", "ram:PermissionResourceType", "ram:ResourceTag/${TagKey}" ]
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "RejectResourceShareInvitation",
@@ -722,8 +722,8 @@
       "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ram:PermissionArn", "ram:PermissionResourceType", "ram:ResourceTag/${TagKey}" ]
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateResourceShare",

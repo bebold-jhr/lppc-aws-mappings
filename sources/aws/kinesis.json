@@ -23,6 +23,7 @@
     "Name" : "AcknowledgeQueueRecords",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -132,8 +133,8 @@
       "ConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:ResourceTag/${TagKey}", "aws:TagKeys" ]
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "CreateStream",
@@ -553,8 +554,8 @@
       }
     },
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "ListShards",
@@ -1061,6 +1062,7 @@
     "Name" : "UpdateQueueRecordsVisibility",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1177,6 +1179,9 @@
   }, {
     "Name" : "AcknowledgeQueueRecords",
     "AuthorizedActions" : [ {
+      "Name" : "AcknowledgeQueueRecords",
+      "Service" : "kinesis"
+    }, {
       "Name" : "AcknowledgeQueueRecords",
       "Service" : "kinesis"
     } ],
@@ -1765,6 +1770,9 @@
   }, {
     "Name" : "UpdateQueueRecordsVisibility",
     "AuthorizedActions" : [ {
+      "Name" : "UpdateQueueRecordsVisibility",
+      "Service" : "kinesis"
+    }, {
       "Name" : "UpdateQueueRecordsVisibility",
       "Service" : "kinesis"
     } ],

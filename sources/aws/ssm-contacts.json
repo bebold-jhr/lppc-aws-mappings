@@ -1178,7 +1178,7 @@
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "contactchannel",
-    "ARNFormats" : [ "arn:${Partition}:ssm-contacts:${Region}:${Account}:contactchannel/${ContactAlias}/${ContactChannelId}" ]
+    "ARNFormats" : [ "arn:${Partition}:ssm-contacts:${Region}:${Account}:contact-channel/${ContactAlias}/${ContactChannelId}" ]
   }, {
     "Name" : "engagement",
     "ARNFormats" : [ "arn:${Partition}:ssm-contacts:${Region}:${Account}:engagement/${ContactAlias}/${EngagementId}" ]

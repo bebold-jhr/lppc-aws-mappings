@@ -308,6 +308,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "GetPartnerAvailabilitySearch",
+    "SDK" : [ {
+      "Name" : "interconnect",
+      "Method" : "get_partner_availability_search",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ListAttachPoints",
     "AuthorizedActions" : [ {
       "Name" : "ListAttachPoints",
@@ -341,6 +348,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "ListPartnerAvailabilitySearches",
+    "SDK" : [ {
+      "Name" : "interconnect",
+      "Method" : "list_partner_availability_searches",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ListTagsForResource",
     "AuthorizedActions" : [ {
       "Name" : "ListTagsForResource",
@@ -349,6 +363,13 @@
     "SDK" : [ {
       "Name" : "interconnect",
       "Method" : "list_tags_for_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "StartPartnerAvailabilitySearch",
+    "SDK" : [ {
+      "Name" : "interconnect",
+      "Method" : "start_partner_availability_search",
       "Package" : "Boto3"
     } ]
   }, {

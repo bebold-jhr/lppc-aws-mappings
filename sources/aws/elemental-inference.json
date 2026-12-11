@@ -52,6 +52,56 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "CreateFunction",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateQuestionSet",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "CreateQuestionSetVersion",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "question-set"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "CreateScheduleAction",
     "Annotations" : {
       "Properties" : {
@@ -118,6 +168,60 @@
     },
     "Resources" : [ {
       "Name" : "feed"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteFunction",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "function"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteQuestionSet",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "question-set"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "DeleteQuestionSetVersion",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "question-set"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -232,6 +336,24 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "GetFunction",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "function"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "GetMetadata",
     "Annotations" : {
       "Properties" : {
@@ -243,6 +365,24 @@
     },
     "Resources" : [ {
       "Name" : "feed"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetQuestionSet",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "question-set"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -265,6 +405,54 @@
     }
   }, {
     "Name" : "ListFeeds",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListFunctions",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListQuestionSetVersions",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "question-set"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "ListQuestionSets",
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -363,6 +551,8 @@
     }, {
       "Name" : "feed"
     }, {
+      "Name" : "function"
+    }, {
       "Name" : "question-set"
     } ],
     "SupportedBy" : {
@@ -385,6 +575,8 @@
       "Name" : "dictionary"
     }, {
       "Name" : "feed"
+    }, {
+      "Name" : "function"
     }, {
       "Name" : "question-set"
     } ],
@@ -423,6 +615,42 @@
     },
     "Resources" : [ {
       "Name" : "feed"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateFunction",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "function"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "UpdateQuestionSet",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "question-set"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -487,6 +715,9 @@
   }, {
     "Name" : "CreateFunction",
     "AuthorizedActions" : [ {
+      "Name" : "CreateFunction",
+      "Service" : "elemental-inference"
+    }, {
       "Name" : "TagResource",
       "Service" : "elemental-inference"
     } ],
@@ -498,6 +729,9 @@
   }, {
     "Name" : "CreateQuestionSet",
     "AuthorizedActions" : [ {
+      "Name" : "CreateQuestionSet",
+      "Service" : "elemental-inference"
+    }, {
       "Name" : "TagResource",
       "Service" : "elemental-inference"
     } ],
@@ -508,6 +742,10 @@
     } ]
   }, {
     "Name" : "CreateQuestionSetVersion",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateQuestionSetVersion",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "create_question_set_version",
@@ -559,6 +797,10 @@
     } ]
   }, {
     "Name" : "DeleteFunction",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteFunction",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "delete_function",
@@ -566,6 +808,10 @@
     } ]
   }, {
     "Name" : "DeleteQuestionSet",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteQuestionSet",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "delete_question_set",
@@ -573,6 +819,10 @@
     } ]
   }, {
     "Name" : "DeleteQuestionSetVersion",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteQuestionSetVersion",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "delete_question_set_version",
@@ -653,6 +903,10 @@
     } ]
   }, {
     "Name" : "GetFunction",
+    "AuthorizedActions" : [ {
+      "Name" : "GetFunction",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "get_function",
@@ -660,6 +914,10 @@
     } ]
   }, {
     "Name" : "GetQuestionSet",
+    "AuthorizedActions" : [ {
+      "Name" : "GetQuestionSet",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "get_question_set",
@@ -689,6 +947,10 @@
     } ]
   }, {
     "Name" : "ListFunctions",
+    "AuthorizedActions" : [ {
+      "Name" : "ListFunctions",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "list_functions",
@@ -696,6 +958,10 @@
     } ]
   }, {
     "Name" : "ListQuestionSetVersions",
+    "AuthorizedActions" : [ {
+      "Name" : "ListQuestionSetVersions",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "list_question_set_versions",
@@ -703,6 +969,10 @@
     } ]
   }, {
     "Name" : "ListQuestionSets",
+    "AuthorizedActions" : [ {
+      "Name" : "ListQuestionSets",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "list_question_sets",
@@ -800,6 +1070,10 @@
     } ]
   }, {
     "Name" : "UpdateFunction",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateFunction",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "update_function",
@@ -807,6 +1081,10 @@
     } ]
   }, {
     "Name" : "UpdateQuestionSet",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateQuestionSet",
+      "Service" : "elemental-inference"
+    } ],
     "SDK" : [ {
       "Name" : "elementalinference",
       "Method" : "update_question_set",
@@ -820,6 +1098,14 @@
   }, {
     "Name" : "feed",
     "ARNFormats" : [ "arn:${Partition}:elemental-inference:${Region}:${Account}:feed/${Id}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
+    "Name" : "function",
+    "ARNFormats" : [ "arn:${Partition}:elemental-inference:${Region}:${Account}:function/${Id}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
+    "Name" : "question-set",
+    "ARNFormats" : [ "arn:${Partition}:elemental-inference:${Region}:${Account}:question-set/${Id}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   } ],
   "Version" : "v1.5"

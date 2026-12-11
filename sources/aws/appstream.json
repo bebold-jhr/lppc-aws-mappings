@@ -746,6 +746,7 @@
     "Name" : "DescribeAppLicenseUsage",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1567,8 +1568,8 @@
       "Name" : "image-builder"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateImagePermissions",
@@ -1888,6 +1889,9 @@
         "iam:PassedToService" : [ "appstream.amazonaws.com" ]
       },
       "Service" : "iam"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "appstream"
     } ],
     "SDK" : [ {
       "Name" : "appstream",
@@ -2144,6 +2148,10 @@
     } ]
   }, {
     "Name" : "DescribeAppLicenseUsage",
+    "AuthorizedActions" : [ {
+      "Name" : "DescribeAppLicenseUsage",
+      "Service" : "appstream"
+    } ],
     "SDK" : [ {
       "Name" : "appstream",
       "Method" : "describe_app_license_usage",

@@ -916,6 +916,40 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "GetResilienceScore",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "service",
+      "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
+    "Name" : "GetScoringConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "GetService",
     "Annotations" : {
       "Properties" : {
@@ -1584,6 +1618,25 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "ListServiceScoreEvents",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "service",
+      "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ListServiceTopologyEdges",
     "Annotations" : {
       "Properties" : {
@@ -1952,6 +2005,21 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "PutScoringConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "PutTestSources",
@@ -3073,6 +3141,28 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "GetResilienceScore",
+    "AuthorizedActions" : [ {
+      "Name" : "GetResilienceScore",
+      "Service" : "resiliencehub"
+    } ],
+    "SDK" : [ {
+      "Name" : "resiliencehubv2",
+      "Method" : "get_resilience_score",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetScoringConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "GetScoringConfiguration",
+      "Service" : "resiliencehub"
+    } ],
+    "SDK" : [ {
+      "Name" : "resiliencehubv2",
+      "Method" : "get_scoring_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "GetService",
     "AuthorizedActions" : [ {
       "Name" : "GetService",
@@ -3486,6 +3576,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "ListServiceScoreEvents",
+    "AuthorizedActions" : [ {
+      "Name" : "ListServiceScoreEvents",
+      "Service" : "resiliencehub"
+    } ],
+    "SDK" : [ {
+      "Name" : "resiliencehubv2",
+      "Method" : "list_service_score_events",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ListServiceTopologyEdges",
     "AuthorizedActions" : [ {
       "Name" : "ListServiceTopologyEdges",
@@ -3707,6 +3808,17 @@
     "SDK" : [ {
       "Name" : "resiliencehub",
       "Method" : "put_draft_app_version_template",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutScoringConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "PutScoringConfiguration",
+      "Service" : "resiliencehub"
+    } ],
+    "SDK" : [ {
+      "Name" : "resiliencehubv2",
+      "Method" : "put_scoring_configuration",
       "Package" : "Boto3"
     } ]
   }, {

@@ -1356,6 +1356,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -9456,6 +9457,21 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "UpdateTrainingPlan",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "UpdateTrial",
     "Annotations" : {
       "Properties" : {
@@ -10633,6 +10649,13 @@
     } ]
   }, {
     "Name" : "CreateLeaderboard",
+    "AuthorizedActions" : [ {
+      "Name" : "AddTags",
+      "Service" : "sagemaker"
+    }, {
+      "Name" : "CreateLeaderboard",
+      "Service" : "sagemaker"
+    } ],
     "SDK" : [ {
       "Name" : "sagemaker",
       "Method" : "create_leaderboard",
@@ -15468,6 +15491,17 @@
     "SDK" : [ {
       "Name" : "sagemaker",
       "Method" : "update_training_job",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateTrainingPlan",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateTrainingPlan",
+      "Service" : "sagemaker"
+    } ],
+    "SDK" : [ {
+      "Name" : "sagemaker",
+      "Method" : "update_training_plan",
       "Package" : "Boto3"
     } ]
   }, {

@@ -214,6 +214,25 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "CreateLayer",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "layer"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "CreateMicrovmAuthToken",
     "Annotations" : {
       "Properties" : {
@@ -453,6 +472,7 @@
     "Name" : "DeleteDurableExecution",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -575,6 +595,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "DeleteLayer",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "layer"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "DeleteLayerVersion",
@@ -1120,6 +1158,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "GetLayer",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "layer"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "GetLayerVersion",
@@ -1701,6 +1757,9 @@
         "IsWrite" : false
       }
     },
+    "Resources" : [ {
+      "Name" : "layer"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
@@ -1941,6 +2000,8 @@
     }, {
       "Name" : "function"
     }, {
+      "Name" : "layer"
+    }, {
       "Name" : "microvmImage"
     }, {
       "Name" : "networkConnector"
@@ -2059,6 +2120,7 @@
     "Name" : "PauseDurableExecution",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2321,6 +2383,7 @@
     "Name" : "ResumeDurableExecution",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2481,6 +2544,8 @@
     }, {
       "Name" : "function"
     }, {
+      "Name" : "layer"
+    }, {
       "Name" : "microvmImage"
     }, {
       "Name" : "networkConnector"
@@ -2531,6 +2596,8 @@
       "Name" : "eventSourceMapping"
     }, {
       "Name" : "function"
+    }, {
+      "Name" : "layer"
     }, {
       "Name" : "microvmImage"
     }, {
@@ -2709,6 +2776,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "UpdateLayer",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "layer"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "UpdateMicrovmImage",
@@ -3037,6 +3122,20 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "CreateLayer",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateLayer",
+      "Service" : "lambda"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "lambda"
+    } ],
+    "SDK" : [ {
+      "Name" : "lambda",
+      "Method" : "create_layer",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "CreateMicrovmAuthToken",
     "AuthorizedActions" : [ {
       "Name" : "CreateMicrovmAuthToken",
@@ -3226,6 +3325,10 @@
     } ]
   }, {
     "Name" : "DeleteDurableExecution",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteDurableExecution",
+      "Service" : "lambda"
+    } ],
     "SDK" : [ {
       "Name" : "lambda",
       "Method" : "delete_durable_execution",
@@ -3295,6 +3398,17 @@
     "SDK" : [ {
       "Name" : "lambda",
       "Method" : "delete_function_url_config",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteLayer",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteLayer",
+      "Service" : "lambda"
+    } ],
+    "SDK" : [ {
+      "Name" : "lambda",
+      "Method" : "delete_layer",
       "Package" : "Boto3"
     } ]
   }, {
@@ -3620,6 +3734,17 @@
     "SDK" : [ {
       "Name" : "lambda",
       "Method" : "get_function_url_config",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetLayer",
+    "AuthorizedActions" : [ {
+      "Name" : "GetLayer",
+      "Service" : "lambda"
+    } ],
+    "SDK" : [ {
+      "Name" : "lambda",
+      "Method" : "get_layer",
       "Package" : "Boto3"
     } ]
   }, {
@@ -4207,6 +4332,10 @@
     } ]
   }, {
     "Name" : "PauseDurableExecution",
+    "AuthorizedActions" : [ {
+      "Name" : "PauseDurableExecution",
+      "Service" : "lambda"
+    } ],
     "SDK" : [ {
       "Name" : "lambda",
       "Method" : "pause_durable_execution",
@@ -4374,6 +4503,10 @@
     } ]
   }, {
     "Name" : "ResumeDurableExecution",
+    "AuthorizedActions" : [ {
+      "Name" : "ResumeDurableExecution",
+      "Service" : "lambda"
+    } ],
     "SDK" : [ {
       "Name" : "lambda",
       "Method" : "resume_durable_execution",
@@ -4621,6 +4754,17 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "UpdateLayer",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateLayer",
+      "Service" : "lambda"
+    } ],
+    "SDK" : [ {
+      "Name" : "lambda",
+      "Method" : "update_layer",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "UpdateMicrovmImage",
     "AuthorizedActions" : [ {
       "Name" : "PassNetworkConnector",
@@ -4750,10 +4894,12 @@
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "layer",
-    "ARNFormats" : [ "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}" ]
+    "ARNFormats" : [ "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "layerVersion",
-    "ARNFormats" : [ "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}:${LayerVersion}" ]
+    "ARNFormats" : [ "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}:${LayerVersion}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "microvmImage",
     "ARNFormats" : [ "arn:${Partition}:lambda:${Region}:${Account}:microvm-image:${MicrovmImageName}" ],

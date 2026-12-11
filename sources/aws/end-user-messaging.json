@@ -459,6 +459,13 @@
     "Types" : [ "ArrayOfString" ]
   } ],
   "Operations" : [ {
+    "Name" : "CreateAgreementAcceptance",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "create_agreement_acceptance",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "CreateBrandProfile",
     "SDK" : [ {
       "Name" : "endusermessaging",
@@ -494,6 +501,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "DeleteAgreementAcceptance",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "delete_agreement_acceptance",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "DeleteBrandProfile",
     "SDK" : [ {
       "Name" : "endusermessaging",
@@ -512,6 +526,20 @@
     "SDK" : [ {
       "Name" : "endusermessaging",
       "Method" : "delete_notify_code_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetAgreement",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "get_agreement",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetAgreementAcceptance",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "get_agreement_acceptance",
       "Package" : "Boto3"
     } ]
   }, {
@@ -540,6 +568,20 @@
     "SDK" : [ {
       "Name" : "endusermessaging",
       "Method" : "get_notify_code_configuration",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListAgreementAcceptances",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "list_agreement_acceptances",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListAgreements",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "list_agreements",
       "Package" : "Boto3"
     } ]
   }, {
@@ -603,6 +645,13 @@
     "SDK" : [ {
       "Name" : "endusermessaging",
       "Method" : "untag_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateAgreementAcceptance",
+    "SDK" : [ {
+      "Name" : "endusermessaging",
+      "Method" : "update_agreement_acceptance",
       "Package" : "Boto3"
     } ]
   }, {
