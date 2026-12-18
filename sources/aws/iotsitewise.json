@@ -830,6 +830,25 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "DeletePipelineExecutionArtifacts",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "pipeline",
+      "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DeletePortal",
     "Annotations" : {
       "Properties" : {
@@ -1603,7 +1622,7 @@
     "Name" : "ExecuteQuery",
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2537,6 +2556,25 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "RedrivePipelineExecution",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : true,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "pipeline",
+      "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "StartPipelineExecution",
@@ -3609,6 +3647,10 @@
     } ]
   }, {
     "Name" : "DeletePipelineExecutionArtifacts",
+    "AuthorizedActions" : [ {
+      "Name" : "DeletePipelineExecutionArtifacts",
+      "Service" : "iotsitewise"
+    } ],
     "SDK" : [ {
       "Name" : "iotsitewise",
       "Method" : "delete_pipeline_execution_artifacts",
@@ -4579,6 +4621,10 @@
     } ]
   }, {
     "Name" : "RedrivePipelineExecution",
+    "AuthorizedActions" : [ {
+      "Name" : "RedrivePipelineExecution",
+      "Service" : "iotsitewise"
+    } ],
     "SDK" : [ {
       "Name" : "iotsitewise",
       "Method" : "redrive_pipeline_execution",

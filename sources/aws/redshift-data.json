@@ -117,7 +117,7 @@
     "ActionConditionKeys" : [ "redshift-data:statement-owner-iam-userid" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,

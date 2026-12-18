@@ -101,7 +101,7 @@
     "Name" : "BatchPutDocument",
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -983,7 +983,7 @@
     "Name" : "Query",
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1001,7 +1001,7 @@
     "Name" : "Retrieve",
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,

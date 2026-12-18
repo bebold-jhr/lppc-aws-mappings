@@ -80,7 +80,7 @@
     "ActionConditionKeys" : [ "geo:DeviceIds" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -118,7 +118,7 @@
     "ActionConditionKeys" : [ "geo:DeviceIds" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -557,7 +557,7 @@
     "ActionConditionKeys" : [ "geo:DeviceIds" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -576,7 +576,7 @@
     "ActionConditionKeys" : [ "geo:DeviceIds" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,

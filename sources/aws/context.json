@@ -1278,11 +1278,20 @@
   }, {
     "Name" : "CreateAgentContext",
     "AuthorizedActions" : [ {
+      "Name" : "AssociateCurationPolicy",
+      "Service" : "context"
+    }, {
       "Name" : "CreateAgentContext",
       "Service" : "context"
     }, {
       "Name" : "PassConnection",
       "Service" : "context"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "context.amazonaws.com" ]
+      },
+      "Service" : "iam"
     }, {
       "Name" : "TagResource",
       "Service" : "context"
@@ -1773,6 +1782,15 @@
   }, {
     "Name" : "UpdateAgentContext",
     "AuthorizedActions" : [ {
+      "Name" : "PassConnection",
+      "Service" : "context"
+    }, {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "context.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
       "Name" : "UpdateAgentContext",
       "Service" : "context"
     } ],
@@ -1797,7 +1815,7 @@
     "AuthorizedActions" : [ {
       "Name" : "PassRole",
       "Context" : {
-        "iam:PassedToService" : [ "context.amazonaws.com", "glue.amazonaws.com" ]
+        "iam:PassedToService" : [ "bedrock.amazonaws.com", "context.amazonaws.com", "glue.amazonaws.com" ]
       },
       "Service" : "iam"
     }, {

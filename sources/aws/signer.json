@@ -268,7 +268,7 @@
     "ActionConditionKeys" : [ "signer:ProfileVersion" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,

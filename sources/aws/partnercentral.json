@@ -143,6 +143,7 @@
     "ActionConditionKeys" : [ "aws:ResourceTag/${TagKey}", "partnercentral:Catalog" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -421,6 +422,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:ResourceTag/${TagKey}", "aws:TagKeys", "partnercentral:Catalog", "partnercentral:ChannelContractType" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -3970,6 +3972,10 @@
     } ]
   }, {
     "Name" : "AssociateBusinessPlan",
+    "AuthorizedActions" : [ {
+      "Name" : "AssociateBusinessPlan",
+      "Service" : "partnercentral"
+    } ],
     "SDK" : [ {
       "Name" : "partnercentral-account",
       "Method" : "associate_business_plan",
@@ -4140,6 +4146,16 @@
     } ]
   }, {
     "Name" : "CreateChannelContract",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateChannelContract",
+      "Service" : "partnercentral"
+    }, {
+      "Name" : "GetProgramManagementAccount",
+      "Service" : "partnercentral"
+    }, {
+      "Name" : "GetRelationship",
+      "Service" : "partnercentral"
+    } ],
     "SDK" : [ {
       "Name" : "partnercentral-channel",
       "Method" : "create_channel_contract",

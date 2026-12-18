@@ -13199,6 +13199,9 @@
       "Name" : "AddTags",
       "Service" : "sagemaker"
     }, {
+      "Name" : "DescribeHubContent",
+      "Service" : "sagemaker"
+    }, {
       "Name" : "ImportHubContent",
       "Service" : "sagemaker"
     }, {

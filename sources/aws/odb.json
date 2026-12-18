@@ -1406,6 +1406,7 @@
     "Name" : "StartAutonomousDatabaseRefresh",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2618,6 +2619,10 @@
     } ]
   }, {
     "Name" : "StartAutonomousDatabaseRefresh",
+    "AuthorizedActions" : [ {
+      "Name" : "StartAutonomousDatabaseRefresh",
+      "Service" : "odb"
+    } ],
     "SDK" : [ {
       "Name" : "odb",
       "Method" : "start_autonomous_database_refresh",

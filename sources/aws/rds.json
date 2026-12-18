@@ -4524,6 +4524,9 @@
       "Name" : "EnableInternetAccessGateway",
       "Service" : "rds"
     }, {
+      "Name" : "EnableVpcNetworking",
+      "Service" : "rds"
+    }, {
       "Name" : "PassRole",
       "Context" : {
         "iam:PassedToService" : [ "rds-preview.amazonaws.com", "rds.amazonaws.com" ]
@@ -6714,7 +6717,7 @@
     "AuthorizedActions" : [ {
       "Name" : "PassRole",
       "Context" : {
-        "iam:PassedToService" : [ "rds.amazonaws.com" ]
+        "iam:PassedToService" : [ "rds-preview.amazonaws.com", "rds.amazonaws.com" ]
       },
       "Service" : "iam"
     }, {

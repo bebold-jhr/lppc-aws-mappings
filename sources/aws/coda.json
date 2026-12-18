@@ -5,6 +5,7 @@
     "Name" : "AcceptDelegation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -22,6 +23,7 @@
     "Name" : "AcceptDelegationRenewal",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -39,6 +41,7 @@
     "Name" : "AssociateCapabilityGrant",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -56,6 +59,7 @@
     "Name" : "CancelDelegation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -74,6 +78,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -92,6 +97,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -110,6 +116,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -127,6 +134,7 @@
     "Name" : "CreateDelegationRenewal",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -145,6 +153,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -162,6 +171,7 @@
     "Name" : "DeleteAccessGroup",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -179,6 +189,7 @@
     "Name" : "DeleteCapability",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -196,6 +207,7 @@
     "Name" : "DeletePackage",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -213,6 +225,7 @@
     "Name" : "DisassociateCapabilityGrant",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -230,6 +243,7 @@
     "Name" : "GetAccessGroup",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -247,6 +261,7 @@
     "Name" : "GetAccessGroupPolicy",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -264,6 +279,7 @@
     "Name" : "GetCapability",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -281,6 +297,7 @@
     "Name" : "GetCapabilityGrant",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -298,6 +315,7 @@
     "Name" : "GetDelegation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -315,6 +333,7 @@
     "Name" : "GetLinkedAccount",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -332,6 +351,7 @@
     "Name" : "GetPackage",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -349,6 +369,7 @@
     "Name" : "GetSettings",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -363,6 +384,7 @@
     "Name" : "ListAccessGroups",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -377,6 +399,7 @@
     "Name" : "ListCapabilities",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -391,6 +414,7 @@
     "Name" : "ListCapabilityGrants",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -405,6 +429,7 @@
     "Name" : "ListDelegations",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -419,6 +444,7 @@
     "Name" : "ListLinkedAccounts",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -433,6 +459,7 @@
     "Name" : "ListPackages",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -447,6 +474,7 @@
     "Name" : "ListTagsForResource",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -474,6 +502,7 @@
     "Name" : "PutAccessGroupPolicy",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -491,6 +520,7 @@
     "Name" : "RejectDelegation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -508,6 +538,7 @@
     "Name" : "RejectDelegationRenewal",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -525,6 +556,7 @@
     "Name" : "RevokeDelegation",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : true,
         "IsTaggingOnly" : false,
@@ -543,6 +575,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : true,
@@ -571,6 +604,7 @@
     "ActionConditionKeys" : [ "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : true,
@@ -598,6 +632,7 @@
     "Name" : "UpdateAccessGroup",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -615,6 +650,7 @@
     "Name" : "UpdateLinkedAccount",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -632,6 +668,7 @@
     "Name" : "UpdateSettings",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -652,6 +689,426 @@
   }, {
     "Name" : "aws:TagKeys",
     "Types" : [ "ArrayOfString" ]
+  } ],
+  "Operations" : [ {
+    "Name" : "AcceptDelegation",
+    "AuthorizedActions" : [ {
+      "Name" : "AcceptDelegation",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "accept_delegation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "AcceptDelegationRenewal",
+    "AuthorizedActions" : [ {
+      "Name" : "AcceptDelegationRenewal",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "accept_delegation_renewal",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "AssociateCapabilityGrant",
+    "AuthorizedActions" : [ {
+      "Name" : "AssociateCapabilityGrant",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "associate_capability_grant",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CancelDelegation",
+    "AuthorizedActions" : [ {
+      "Name" : "CancelDelegation",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "cancel_delegation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateAccessGroup",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateAccessGroup",
+      "Service" : "coda"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "create_access_group",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateCapability",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateCapability",
+      "Service" : "coda"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "create_capability",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateDelegation",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateDelegation",
+      "Service" : "coda"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "create_delegation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreateDelegationRenewal",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateDelegationRenewal",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "create_delegation_renewal",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "CreatePackage",
+    "AuthorizedActions" : [ {
+      "Name" : "CreatePackage",
+      "Service" : "coda"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "create_package",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteAccessGroup",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteAccessGroup",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "delete_access_group",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteCapability",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteCapability",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "delete_capability",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeletePackage",
+    "AuthorizedActions" : [ {
+      "Name" : "DeletePackage",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "delete_package",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DisassociateCapabilityGrant",
+    "AuthorizedActions" : [ {
+      "Name" : "DisassociateCapabilityGrant",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "disassociate_capability_grant",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetAccessGroup",
+    "AuthorizedActions" : [ {
+      "Name" : "GetAccessGroup",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_access_group",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetAccessGroupPolicy",
+    "AuthorizedActions" : [ {
+      "Name" : "GetAccessGroupPolicy",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_access_group_policy",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetCapability",
+    "AuthorizedActions" : [ {
+      "Name" : "GetCapability",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_capability",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetCapabilityGrant",
+    "AuthorizedActions" : [ {
+      "Name" : "GetCapabilityGrant",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_capability_grant",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetDelegation",
+    "AuthorizedActions" : [ {
+      "Name" : "GetDelegation",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_delegation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetLinkedAccount",
+    "AuthorizedActions" : [ {
+      "Name" : "GetLinkedAccount",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_linked_account",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetPackage",
+    "AuthorizedActions" : [ {
+      "Name" : "GetPackage",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_package",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetSettings",
+    "AuthorizedActions" : [ {
+      "Name" : "GetSettings",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "get_settings",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListAccessGroups",
+    "AuthorizedActions" : [ {
+      "Name" : "ListAccessGroups",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_access_groups",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListCapabilities",
+    "AuthorizedActions" : [ {
+      "Name" : "ListCapabilities",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_capabilities",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListCapabilityGrants",
+    "AuthorizedActions" : [ {
+      "Name" : "ListCapabilityGrants",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_capability_grants",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListDelegations",
+    "AuthorizedActions" : [ {
+      "Name" : "ListDelegations",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_delegations",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListLinkedAccounts",
+    "AuthorizedActions" : [ {
+      "Name" : "ListLinkedAccounts",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_linked_accounts",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListPackages",
+    "AuthorizedActions" : [ {
+      "Name" : "ListPackages",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_packages",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListTagsForResource",
+    "AuthorizedActions" : [ {
+      "Name" : "ListTagsForResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "list_tags_for_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutAccessGroupPolicy",
+    "AuthorizedActions" : [ {
+      "Name" : "PutAccessGroupPolicy",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "put_access_group_policy",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RejectDelegation",
+    "AuthorizedActions" : [ {
+      "Name" : "RejectDelegation",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "reject_delegation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RejectDelegationRenewal",
+    "AuthorizedActions" : [ {
+      "Name" : "RejectDelegationRenewal",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "reject_delegation_renewal",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "RevokeDelegation",
+    "AuthorizedActions" : [ {
+      "Name" : "RevokeDelegation",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "revoke_delegation",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "TagResource",
+    "AuthorizedActions" : [ {
+      "Name" : "TagResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "tag_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UntagResource",
+    "AuthorizedActions" : [ {
+      "Name" : "UntagResource",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "untag_resource",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateAccessGroup",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateAccessGroup",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "update_access_group",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateLinkedAccount",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateLinkedAccount",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "update_linked_account",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "UpdateSettings",
+    "AuthorizedActions" : [ {
+      "Name" : "UpdateSettings",
+      "Service" : "coda"
+    } ],
+    "SDK" : [ {
+      "Name" : "coda",
+      "Method" : "update_settings",
+      "Package" : "Boto3"
+    } ]
   } ],
   "Resources" : [ {
     "Name" : "access-group",

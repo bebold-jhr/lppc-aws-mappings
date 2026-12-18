@@ -171,6 +171,24 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "DeleteFunction",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "function"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DeleteLiveSource",
     "Annotations" : {
       "Properties" : {
@@ -407,6 +425,24 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "GetFunction",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "function"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "GetPlaybackConfiguration",
     "Annotations" : {
       "Properties" : {
@@ -473,6 +509,21 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "ListFunctions",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : true,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "ListLiveSources",
@@ -551,6 +602,8 @@
     "Resources" : [ {
       "Name" : "channel"
     }, {
+      "Name" : "function"
+    }, {
       "Name" : "liveSource"
     }, {
       "Name" : "playbackConfiguration"
@@ -595,6 +648,22 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "PutFunction",
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "PutPlaybackConfiguration",
@@ -663,6 +732,8 @@
     "Resources" : [ {
       "Name" : "channel"
     }, {
+      "Name" : "function"
+    }, {
       "Name" : "liveSource"
     }, {
       "Name" : "playbackConfiguration"
@@ -689,6 +760,8 @@
     },
     "Resources" : [ {
       "Name" : "channel"
+    }, {
+      "Name" : "function"
     }, {
       "Name" : "liveSource"
     }, {
@@ -933,6 +1006,10 @@
     } ]
   }, {
     "Name" : "DeleteFunction",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteFunction",
+      "Service" : "mediatailor"
+    } ],
     "SDK" : [ {
       "Name" : "mediatailor",
       "Method" : "delete_function",
@@ -1083,6 +1160,10 @@
     } ]
   }, {
     "Name" : "GetFunction",
+    "AuthorizedActions" : [ {
+      "Name" : "GetFunction",
+      "Service" : "mediatailor"
+    } ],
     "SDK" : [ {
       "Name" : "mediatailor",
       "Method" : "get_function",
@@ -1134,6 +1215,10 @@
     } ]
   }, {
     "Name" : "ListFunctions",
+    "AuthorizedActions" : [ {
+      "Name" : "ListFunctions",
+      "Service" : "mediatailor"
+    } ],
     "SDK" : [ {
       "Name" : "mediatailor",
       "Method" : "list_functions",
@@ -1219,6 +1304,9 @@
   }, {
     "Name" : "PutFunction",
     "AuthorizedActions" : [ {
+      "Name" : "PutFunction",
+      "Service" : "mediatailor"
+    }, {
       "Name" : "TagResource",
       "Service" : "mediatailor"
     } ],
@@ -1346,6 +1434,10 @@
     "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:channel/${ChannelName}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
+    "Name" : "function",
+    "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:function/${FunctionId}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
+  }, {
     "Name" : "liveSource",
     "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:liveSource/${SourceLocationName}/${LiveSourceName}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
@@ -1355,10 +1447,12 @@
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "prefetchSchedule",
-    "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:prefetchSchedule/${ResourceId}" ]
+    "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:prefetchSchedule/${ResourceId}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "program",
-    "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:program/${ChannelName}/${ProgramName}" ]
+    "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:program/${ChannelName}/${ProgramName}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "sourceLocation",
     "ARNFormats" : [ "arn:${Partition}:mediatailor:${Region}:${Account}:sourceLocation/${SourceLocationName}" ],

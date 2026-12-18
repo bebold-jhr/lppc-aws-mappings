@@ -276,6 +276,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "cloudwatch:HasAccessGrant" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1754,7 +1755,7 @@
     "ActionConditionKeys" : [ "cloudwatch:HasAccessGrant" ],
     "Annotations" : {
       "Properties" : {
-        "IsDataPlane" : false,
+        "IsDataPlane" : true,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -3627,6 +3628,13 @@
     } ]
   }, {
     "Name" : "CreateOmniSlo",
+    "AuthorizedActions" : [ {
+      "Name" : "CreateOmniSlo",
+      "Service" : "cloudwatch"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "cloudwatch"
+    } ],
     "SDK" : [ {
       "Name" : "cloudwatchomni",
       "Method" : "create_omni_slo",

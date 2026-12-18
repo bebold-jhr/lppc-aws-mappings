@@ -8431,6 +8431,9 @@
   }, {
     "Name" : "GetTrustedAccessProgram",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "GetTrustedAccessProgram",
       "Service" : "bedrock"
     } ],
