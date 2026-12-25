@@ -22,7 +22,7 @@
   "service" : "account",
   "serviceName" : "Account",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/account/account.json",
-  "modified" : 1794344524
+  "modified" : 1797987723
 }, {
   "service" : "account-access",
   "serviceName" : "Account access manager",
@@ -67,7 +67,7 @@
   "service" : "agent-registry",
   "serviceName" : "Agent Registry",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/agent-registry/agent-registry.json",
-  "modified" : 1796158922
+  "modified" : 1797825714
 }, {
   "service" : "agentaccess-mcp",
   "serviceName" : "WorkSpaces AgentAccess MCP",
@@ -117,7 +117,7 @@
   "service" : "aoss",
   "serviceName" : "OpenSearch Serverless",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/aoss/aoss.json",
-  "modified" : 1797483724
+  "modified" : 1798016523
 }, {
   "service" : "apex",
   "serviceName" : "Edge Analytics Platform",
@@ -202,7 +202,7 @@
   "service" : "appstream",
   "serviceName" : "AppStream 2.0",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/appstream/appstream.json",
-  "modified" : 1796792518
+  "modified" : 1797915716
 }, {
   "service" : "appstudio",
   "serviceName" : "App Studio",
@@ -362,7 +362,7 @@
   "service" : "bedrock",
   "serviceName" : "Bedrock",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/bedrock/bedrock.json",
-  "modified" : 1797566518
+  "modified" : 1797915717
 }, {
   "service" : "bedrock-agentcore",
   "serviceName" : "Bedrock-Agentcore",
@@ -457,7 +457,7 @@
   "service" : "cloudformation",
   "serviceName" : "CloudFormation",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/cloudformation/cloudformation.json",
-  "modified" : 1796864516
+  "modified" : 1798059720
 }, {
   "service" : "cloudfront",
   "serviceName" : "CloudFront",
@@ -537,7 +537,7 @@
   "service" : "codedeploy",
   "serviceName" : "CodeDeploy",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/codedeploy/codedeploy.json",
-  "modified" : 1795669316
+  "modified" : 1798171313
 }, {
   "service" : "codedeploy-commands-secure",
   "serviceName" : "CodeDeploy Commands Secure",
@@ -567,7 +567,7 @@
   "service" : "codepipeline",
   "serviceName" : "CodePipeline",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/codepipeline/codepipeline.json",
-  "modified" : 1792604709
+  "modified" : 1798084918
 }, {
   "service" : "codestar-connections",
   "serviceName" : "CodeStar Connections",
@@ -592,7 +592,7 @@
   "service" : "cognito-idp",
   "serviceName" : "Cognito User Pools",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/cognito-idp/cognito-idp.json",
-  "modified" : 1796756523
+  "modified" : 1798059720
 }, {
   "service" : "cognito-sync",
   "serviceName" : "Cognito Sync",
@@ -622,7 +622,7 @@
   "service" : "connect",
   "serviceName" : "Connect",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/connect/connect.json",
-  "modified" : 1796932917
+  "modified" : 1798059717
 }, {
   "service" : "connect-campaigns",
   "serviceName" : "Connect Outbound Campaigns",
@@ -647,7 +647,7 @@
   "service" : "continuum",
   "serviceName" : "Continuum",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/continuum/continuum.json",
-  "modified" : 1797296521
+  "modified" : 1797991318
 }, {
   "service" : "controlcatalog",
   "serviceName" : "Control Catalog",
@@ -792,7 +792,7 @@
   "service" : "ec2",
   "serviceName" : "EC2",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/ec2/ec2.json",
-  "modified" : 1797454926
+  "modified" : 1798059725
 }, {
   "service" : "ec2-instance-connect",
   "serviceName" : "EC2 Instance Connect",
@@ -922,12 +922,12 @@
   "service" : "es",
   "serviceName" : "OpenSearch Service",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/es/es.json",
-  "modified" : 1796929319
+  "modified" : 1798059718
 }, {
   "service" : "events",
   "serviceName" : "EventBridge",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/events/events.json",
-  "modified" : 1795147322
+  "modified" : 1797915719
 }, {
   "service" : "eventsbilltoaws",
   "serviceName" : "eventsbilltoaws",
@@ -1087,7 +1087,7 @@
   "service" : "healthlake",
   "serviceName" : "HealthLake",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/healthlake/healthlake.json",
-  "modified" : 1792604738
+  "modified" : 1797897720
 }, {
   "service" : "honeycode",
   "serviceName" : "Honeycode",
@@ -1097,7 +1097,7 @@
   "service" : "iam",
   "serviceName" : "IAM",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/iam/iam.json",
-  "modified" : 1797541321
+  "modified" : 1798088520
 }, {
   "service" : "identity-sync",
   "serviceName" : "Identity Sync",
@@ -1157,7 +1157,7 @@
   "service" : "invoicing",
   "serviceName" : "Invoicing Service",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/invoicing/invoicing.json",
-  "modified" : 1796778134
+  "modified" : 1797627715
 }, {
   "service" : "iot",
   "serviceName" : "IoT",
@@ -1287,7 +1287,7 @@
   "service" : "lambda",
   "serviceName" : "Lambda",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/lambda/lambda.json",
-  "modified" : 1797469322
+  "modified" : 1798059722
 }, {
   "service" : "launchwizard",
   "serviceName" : "Launch Wizard",
@@ -1387,7 +1387,7 @@
   "service" : "mediaconvert",
   "serviceName" : "MediaConvert",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/mediaconvert/mediaconvert.json",
-  "modified" : 1796684523
+  "modified" : 1798059726
 }, {
   "service" : "mediaimport",
   "serviceName" : "mediaimport",
@@ -1557,7 +1557,7 @@
   "service" : "odb",
   "serviceName" : "Oracle Database@AWS",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/odb/odb.json",
-  "modified" : 1797307317
+  "modified" : 1797915717
 }, {
   "service" : "omics",
   "serviceName" : "Omics",
@@ -1587,7 +1587,7 @@
   "service" : "organizations",
   "serviceName" : "Organizations",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/organizations/organizations.json",
-  "modified" : 1796691727
+  "modified" : 1798059727
 }, {
   "service" : "osis",
   "serviceName" : "OpenSearch Ingestion",
@@ -1687,7 +1687,7 @@
   "service" : "proton",
   "serviceName" : "Proton",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/proton/proton.json",
-  "modified" : 1797220917
+  "modified" : 1798084918
 }, {
   "service" : "purchase-orders",
   "serviceName" : "Purchase Orders",
@@ -1912,7 +1912,7 @@
   "service" : "sagemaker",
   "serviceName" : "SageMaker",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/sagemaker/sagemaker.json",
-  "modified" : 1797224519
+  "modified" : 1797624121
 }, {
   "service" : "sagemaker-data-science-assistant",
   "serviceName" : "SageMakerDataScienceAssistant",
@@ -1977,7 +1977,7 @@
   "service" : "securityhub",
   "serviceName" : "SecurityHub",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/securityhub/securityhub.json",
-  "modified" : 1797562919
+  "modified" : 1797901321
 }, {
   "service" : "securitylake",
   "serviceName" : "SecurityLake",
@@ -2062,7 +2062,7 @@
   "service" : "social-messaging",
   "serviceName" : "Social Messaging",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/social-messaging/social-messaging.json",
-  "modified" : 1797357722
+  "modified" : 1797875078
 }, {
   "service" : "sqlworkbench",
   "serviceName" : "SQL Workbench",
@@ -2327,7 +2327,7 @@
   "service" : "wellarchitected",
   "serviceName" : "Well-Architected Tool",
   "url" : "https://servicereference.us-east-1.amazonaws.com/v1/wellarchitected/wellarchitected.json",
-  "modified" : 1796756526
+  "modified" : 1798059724
 }, {
   "service" : "wickr",
   "serviceName" : "Wickr",

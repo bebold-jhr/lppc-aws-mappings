@@ -128,6 +128,7 @@
     }
   }, {
     "Name" : "GetInvoicePDF",
+    "ActionConditionKeys" : [ "invoicing:ContractId" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -189,7 +190,23 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "ListInvoiceLineItems",
+    "ActionConditionKeys" : [ "invoicing:ContractId" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ListInvoiceSummaries",
+    "ActionConditionKeys" : [ "invoicing:ContractId" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -447,6 +464,9 @@
   }, {
     "Name" : "aws:TagKeys",
     "Types" : [ "ArrayOfString" ]
+  }, {
+    "Name" : "invoicing:ContractId",
+    "Types" : [ "String" ]
   } ],
   "Operations" : [ {
     "Name" : "BatchGetInvoiceProfile",

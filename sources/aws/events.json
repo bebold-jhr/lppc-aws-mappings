@@ -1564,6 +1564,9 @@
         "iam:PassedToService" : [ "events.amazonaws.com" ]
       },
       "Service" : "iam"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "events"
     } ],
     "SDK" : [ {
       "Name" : "events",

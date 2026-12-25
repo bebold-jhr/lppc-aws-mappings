@@ -59,6 +59,24 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "DeleteMpaConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "account"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "DisableRegion",
     "ActionConditionKeys" : [ "account:TargetRegion" ],
     "Annotations" : {
@@ -180,6 +198,24 @@
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true
+    }
+  }, {
+    "Name" : "GetMpaConfiguration",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "Resources" : [ {
+      "Name" : "account"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
     }
   }, {
     "Name" : "GetPrimaryEmail",
@@ -320,6 +356,25 @@
       "IAM Action Last Accessed" : true
     }
   }, {
+    "Name" : "PutMpaConfiguration",
+    "ActionConditionKeys" : [ "account:MpaApprovalTeamArn" ],
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : true
+      }
+    },
+    "Resources" : [ {
+      "Name" : "account"
+    } ],
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "ReopenAccount",
     "Annotations" : {
       "Properties" : {
@@ -409,6 +464,9 @@
     "Name" : "account:EmailTargetDomain",
     "Types" : [ "String" ]
   }, {
+    "Name" : "account:MpaApprovalTeamArn",
+    "Types" : [ "ARN" ]
+  }, {
     "Name" : "account:TargetRegion",
     "Types" : [ "String" ]
   } ],
@@ -435,6 +493,17 @@
     "SDK" : [ {
       "Name" : "account",
       "Method" : "delete_alternate_contact",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DeleteMpaConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteMpaConfiguration",
+      "Service" : "account"
+    } ],
+    "SDK" : [ {
+      "Name" : "account",
+      "Method" : "delete_mpa_configuration",
       "Package" : "Boto3"
     } ]
   }, {
@@ -501,6 +570,17 @@
     "SDK" : [ {
       "Name" : "account",
       "Method" : "get_gov_cloud_account_information",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "GetMpaConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "GetMpaConfiguration",
+      "Service" : "account"
+    } ],
+    "SDK" : [ {
+      "Name" : "account",
+      "Method" : "get_mpa_configuration",
       "Package" : "Boto3"
     } ]
   }, {
@@ -581,6 +661,17 @@
     "SDK" : [ {
       "Name" : "account",
       "Method" : "put_contact_information",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "PutMpaConfiguration",
+    "AuthorizedActions" : [ {
+      "Name" : "PutMpaConfiguration",
+      "Service" : "account"
+    } ],
+    "SDK" : [ {
+      "Name" : "account",
+      "Method" : "put_mpa_configuration",
       "Package" : "Boto3"
     } ]
   }, {

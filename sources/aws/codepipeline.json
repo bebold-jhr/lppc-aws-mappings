@@ -827,6 +827,9 @@
       "Service" : "codepipeline"
     }, {
       "Name" : "PassConnection",
+      "Service" : "codeconnections"
+    }, {
+      "Name" : "PassConnection",
       "Service" : "codestar-connections"
     }, {
       "Name" : "PassRole",
@@ -1281,6 +1284,9 @@
   }, {
     "Name" : "UpdatePipeline",
     "AuthorizedActions" : [ {
+      "Name" : "PassConnection",
+      "Service" : "codeconnections"
+    }, {
       "Name" : "PassConnection",
       "Service" : "codestar-connections"
     }, {

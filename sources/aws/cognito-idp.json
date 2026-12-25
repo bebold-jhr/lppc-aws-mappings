@@ -604,8 +604,6 @@
     },
     "Resources" : [ {
       "Name" : "userpool"
-    }, {
-      "Name" : "webacl"
     } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
@@ -1856,9 +1854,6 @@
         "IsWrite" : false
       }
     },
-    "Resources" : [ {
-      "Name" : "webacl"
-    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : false,
       "IAM Action Last Accessed" : false
@@ -2998,6 +2993,13 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "AssociateManagedLoginBranding",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "associate_managed_login_branding",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "AssociateSoftwareToken",
     "AuthorizedActions" : [ {
       "Name" : "AssociateSoftwareToken",
@@ -3006,6 +3008,13 @@
     "SDK" : [ {
       "Name" : "cognito-idp",
       "Method" : "associate_software_token",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "AssociateTerms",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "associate_terms",
       "Package" : "Boto3"
     } ]
   }, {
@@ -3503,6 +3512,20 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "DisassociateManagedLoginBranding",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "disassociate_managed_login_branding",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "DisassociateTerms",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "disassociate_terms",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ForgetDevice",
     "AuthorizedActions" : [ {
       "Name" : "ForgetDevice",
@@ -3796,6 +3819,20 @@
       "Package" : "Boto3"
     } ]
   }, {
+    "Name" : "ListManagedLoginBrandingAssociations",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "list_managed_login_branding_associations",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListManagedLoginBrandings",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "list_managed_login_brandings",
+      "Package" : "Boto3"
+    } ]
+  }, {
     "Name" : "ListPointInTimeRecoveries",
     "AuthorizedActions" : [ {
       "Name" : "ListPointInTimeRecoveries",
@@ -3837,6 +3874,13 @@
     "SDK" : [ {
       "Name" : "cognito-idp",
       "Method" : "list_terms",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "ListTermsAssociations",
+    "SDK" : [ {
+      "Name" : "cognito-idp",
+      "Method" : "list_terms_associations",
       "Package" : "Boto3"
     } ]
   }, {
@@ -4349,9 +4393,6 @@
     "Name" : "userpool",
     "ARNFormats" : [ "arn:${Partition}:cognito-idp:${Region}:${Account}:userpool/${UserPoolId}" ],
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
-  }, {
-    "Name" : "webacl",
-    "ARNFormats" : [ "arn:${Partition}:wafv2:${Region}:${Account}:${Scope}/webacl/${Name}/${Id}" ]
   } ],
   "Version" : "v1.5"
 }

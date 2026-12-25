@@ -9622,6 +9622,9 @@
   }, {
     "Name" : "StartTrustedAccessProgramOrganizationApplication",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "StartTrustedAccessProgramOrganizationApplication",
       "Service" : "bedrock"
     } ],

@@ -1596,7 +1596,7 @@
     }
   }, {
     "Name" : "CreateMonitoringSchedule",
-    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "sagemaker:InstanceTypes", "sagemaker:InterContainerTrafficEncryption", "sagemaker:MaxRuntimeInSeconds", "sagemaker:NetworkIsolation", "sagemaker:OutputKmsKeyArn", "sagemaker:VolumeKmsKeyArn", "sagemaker:VpcSecurityGroupIds", "sagemaker:VpcSubnets" ],
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "sagemaker:InstanceTypes", "sagemaker:InterContainerTrafficEncryption", "sagemaker:MaxRuntimeInSeconds", "sagemaker:ModelMonitorJobDefinitionName", "sagemaker:NetworkIsolation", "sagemaker:OutputKmsKeyArn", "sagemaker:VolumeKmsKeyArn", "sagemaker:VpcSecurityGroupIds", "sagemaker:VpcSubnets" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -9237,7 +9237,7 @@
     }
   }, {
     "Name" : "UpdateMonitoringSchedule",
-    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "sagemaker:InstanceTypes", "sagemaker:InterContainerTrafficEncryption", "sagemaker:MaxRuntimeInSeconds", "sagemaker:NetworkIsolation", "sagemaker:OutputKmsKeyArn", "sagemaker:VolumeKmsKeyArn", "sagemaker:VpcSecurityGroupIds", "sagemaker:VpcSubnets" ],
+    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "sagemaker:InstanceTypes", "sagemaker:InterContainerTrafficEncryption", "sagemaker:MaxRuntimeInSeconds", "sagemaker:ModelMonitorJobDefinitionName", "sagemaker:NetworkIsolation", "sagemaker:OutputKmsKeyArn", "sagemaker:VolumeKmsKeyArn", "sagemaker:VpcSecurityGroupIds", "sagemaker:VpcSubnets" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -9694,6 +9694,9 @@
     "Types" : [ "String" ]
   }, {
     "Name" : "sagemaker:ModelLifeCycle:StageStatus",
+    "Types" : [ "String" ]
+  }, {
+    "Name" : "sagemaker:ModelMonitorJobDefinitionName",
     "Types" : [ "String" ]
   }, {
     "Name" : "sagemaker:NetworkIsolation",
@@ -15754,7 +15757,8 @@
     "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "sagemaker:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "mlflow-tracking-server",
-    "ARNFormats" : [ "arn:${Partition}:sagemaker:${Region}:${Account}:mlflow-tracking-server/${MlflowTrackingServerName}" ]
+    "ARNFormats" : [ "arn:${Partition}:sagemaker:${Region}:${Account}:mlflow-tracking-server/${MlflowTrackingServerName}" ],
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "sagemaker:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "model",
     "ARNFormats" : [ "arn:${Partition}:sagemaker:${Region}:${Account}:model/${ModelName}" ],

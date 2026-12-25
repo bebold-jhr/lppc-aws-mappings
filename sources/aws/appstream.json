@@ -2585,6 +2585,12 @@
   }, {
     "Name" : "UpdateAppBlockBuilder",
     "AuthorizedActions" : [ {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "appstream.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
       "Name" : "UpdateAppBlockBuilder",
       "Service" : "appstream"
     } ],

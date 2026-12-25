@@ -1143,6 +1143,7 @@
     "Name" : "DisableOrganizationsRootCredentialsManagement",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1157,6 +1158,7 @@
     "Name" : "DisableOrganizationsRootSessions",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1258,6 +1260,7 @@
     "Name" : "EnableOrganizationsRootCredentialsManagement",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1272,6 +1275,7 @@
     "Name" : "EnableOrganizationsRootSessions",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2386,6 +2390,7 @@
     "Name" : "ListOrganizationsFeatures",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : true,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -3401,6 +3406,21 @@
       "IAM Action Last Accessed" : false
     }
   }, {
+    "Name" : "TestRequestAuthorizationPolicies",
+    "Annotations" : {
+      "Properties" : {
+        "IsDataPlane" : false,
+        "IsList" : false,
+        "IsPermissionManagement" : false,
+        "IsTaggingOnly" : false,
+        "IsWrite" : false
+      }
+    },
+    "SupportedBy" : {
+      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Action Last Accessed" : false
+    }
+  }, {
     "Name" : "UntagInstanceProfile",
     "ActionConditionKeys" : [ "aws:TagKeys" ],
     "Annotations" : {
@@ -3700,8 +3720,8 @@
       "Name" : "delegation-request"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateGroup",
@@ -4856,6 +4876,10 @@
     } ]
   }, {
     "Name" : "DisableOrganizationsRootCredentialsManagement",
+    "AuthorizedActions" : [ {
+      "Name" : "DisableOrganizationsRootCredentialsManagement",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam",
       "Method" : "disable_organizations_root_credentials_management",
@@ -4863,6 +4887,10 @@
     } ]
   }, {
     "Name" : "DisableOrganizationsRootSessions",
+    "AuthorizedActions" : [ {
+      "Name" : "DisableOrganizationsRootSessions",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam",
       "Method" : "disable_organizations_root_sessions",
@@ -4914,6 +4942,10 @@
     } ]
   }, {
     "Name" : "EnableOrganizationsRootCredentialsManagement",
+    "AuthorizedActions" : [ {
+      "Name" : "EnableOrganizationsRootCredentialsManagement",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam",
       "Method" : "enable_organizations_root_credentials_management",
@@ -4921,6 +4953,10 @@
     } ]
   }, {
     "Name" : "EnableOrganizationsRootSessions",
+    "AuthorizedActions" : [ {
+      "Name" : "EnableOrganizationsRootSessions",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam",
       "Method" : "enable_organizations_root_sessions",
@@ -5588,6 +5624,10 @@
     } ]
   }, {
     "Name" : "ListOrganizationsFeatures",
+    "AuthorizedActions" : [ {
+      "Name" : "ListOrganizationsFeatures",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam",
       "Method" : "list_organizations_features",
@@ -6170,6 +6210,10 @@
     } ]
   }, {
     "Name" : "TestRequestAuthorizationPolicies",
+    "AuthorizedActions" : [ {
+      "Name" : "TestRequestAuthorizationPolicies",
+      "Service" : "iam"
+    } ],
     "SDK" : [ {
       "Name" : "iam-toolbox",
       "Method" : "test_request_authorization_policies",
