@@ -3099,6 +3099,9 @@
   }, {
     "Name" : "PutIntegration",
     "AuthorizedActions" : [ {
+      "Name" : "POST",
+      "Service" : "apigateway"
+    }, {
       "Name" : "PUT",
       "Service" : "apigateway"
     }, {
@@ -3472,6 +3475,9 @@
     "Name" : "UpdateIntegration",
     "AuthorizedActions" : [ {
       "Name" : "PATCH",
+      "Service" : "apigateway"
+    }, {
+      "Name" : "POST",
       "Service" : "apigateway"
     }, {
       "Name" : "PassRole",

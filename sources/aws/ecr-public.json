@@ -817,9 +817,6 @@
   }, {
     "Name" : "aws:TagKeys",
     "Types" : [ "ArrayOfString" ]
-  }, {
-    "Name" : "ecr-public:ResourceTag/${TagKey}",
-    "Types" : [ "String" ]
   } ],
   "Operations" : [ {
     "Name" : "AssociateRepositories",
@@ -1299,14 +1296,14 @@
   }, {
     "Name" : "premium-repository",
     "ARNFormats" : [ "arn:${Partition}:ecr-public::${Account}:premium-repository/${RepositoryName}" ],
-    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ecr-public:ResourceTag/${TagKey}" ]
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   }, {
     "Name" : "registry",
     "ARNFormats" : [ "arn:${Partition}:ecr-public::${Account}:registry/${RegistryId}" ]
   }, {
     "Name" : "repository",
     "ARNFormats" : [ "arn:${Partition}:ecr-public::${Account}:repository/${RepositoryName}" ],
-    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}", "ecr-public:ResourceTag/${TagKey}" ]
+    "ConditionKeys" : [ "aws:ResourceTag/${TagKey}" ]
   } ],
   "Version" : "v1.5"
 }

@@ -130,6 +130,7 @@
     }
   }, {
     "Name" : "DeleteRegistryRecord",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -185,6 +186,7 @@
     }
   }, {
     "Name" : "GetDiscoverableRegistryRecord",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : true,
@@ -239,6 +241,7 @@
     }
   }, {
     "Name" : "GetRegistryRecord",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -377,6 +380,7 @@
     }
   }, {
     "Name" : "ListTagsForResource",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -436,6 +440,7 @@
     }
   }, {
     "Name" : "QuarantineRegisteredWorkload",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -472,6 +477,7 @@
     }
   }, {
     "Name" : "SubmitRegistryRecordForApproval",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -490,7 +496,7 @@
     }
   }, {
     "Name" : "TagResource",
-    "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "aws:RequestTag/${TagKey}", "aws:ResourceTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -513,6 +519,7 @@
     }
   }, {
     "Name" : "UnquarantineRegisteredWorkload",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -531,7 +538,7 @@
     }
   }, {
     "Name" : "UntagResource",
-    "ActionConditionKeys" : [ "aws:TagKeys" ],
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "aws:ResourceTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -590,6 +597,7 @@
     }
   }, {
     "Name" : "UpdateRegistryRecord",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -608,6 +616,7 @@
     }
   }, {
     "Name" : "UpdateRegistryRecordStatus",
+    "ActionConditionKeys" : [ "agent-registry:RecordCreatorAccount", "agent-registry:RecordSourceAccount" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,

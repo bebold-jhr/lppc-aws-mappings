@@ -6445,6 +6445,9 @@
     "AuthorizedActions" : [ {
       "Name" : "ArchiveProject",
       "Service" : "bedrock"
+    }, {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
     } ],
     "SDK" : [ {
       "Name" : "bedrock",
@@ -8316,6 +8319,9 @@
   }, {
     "Name" : "GetOrganizationDataRetentionStorage",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "GetOrganizationDataRetentionStorage",
       "Service" : "bedrock"
     } ],
@@ -8445,6 +8451,9 @@
   }, {
     "Name" : "GetTrustedAccessProgramAccountEnrollment",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "GetTrustedAccessProgramAccountEnrollment",
       "Service" : "bedrock"
     } ],
@@ -8456,6 +8465,9 @@
   }, {
     "Name" : "GetTrustedAccessProgramOrganizationEnrollment",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "GetTrustedAccessProgramOrganizationEnrollment",
       "Service" : "bedrock"
     } ],
@@ -9439,6 +9451,9 @@
   }, {
     "Name" : "PutTrustedAccessProgramAccountEnrollment",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "PutTrustedAccessProgramAccountEnrollment",
       "Service" : "bedrock"
     } ],
@@ -9636,6 +9651,9 @@
   }, {
     "Name" : "StartTrustedAccessProgramProjectApplication",
     "AuthorizedActions" : [ {
+      "Name" : "CallWithBearerToken",
+      "Service" : "bedrock"
+    }, {
       "Name" : "StartTrustedAccessProgramProjectApplication",
       "Service" : "bedrock"
     } ],

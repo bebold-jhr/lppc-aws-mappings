@@ -750,8 +750,8 @@
       "Name" : "analytics-dashboard"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "CreateAnalyticsWidget",
@@ -769,8 +769,8 @@
       "Name" : "analytics-widget"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "CreateAttachedFile",
@@ -1614,8 +1614,8 @@
       "Name" : "analytics-dashboard"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "DeleteAnalyticsWidget",
@@ -1633,8 +1633,8 @@
       "Name" : "analytics-widget"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "DeleteAttachedFile",
@@ -2380,7 +2380,7 @@
       "Name" : "analytics-dashboard"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : false
     }
   }, {
@@ -2399,7 +2399,7 @@
       "Name" : "analytics-widget"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
+      "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : false
     }
   }, {
@@ -3883,8 +3883,8 @@
       "Name" : "instance"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "ListAnalyticsDataAssociations",
@@ -3940,8 +3940,8 @@
       "Name" : "instance"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "ListApprovedOrigins",
@@ -5502,8 +5502,8 @@
       "Name" : "instance"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "SearchAnalyticsWidgets",
@@ -5521,8 +5521,8 @@
       "Name" : "instance"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "SearchAvailablePhoneNumbers",
@@ -6802,8 +6802,8 @@
       "Name" : "analytics-dashboard"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateAnalyticsDashboardMetadata",
@@ -6821,8 +6821,8 @@
       "Name" : "analytics-dashboard"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateAnalyticsWidgetContent",
@@ -6840,8 +6840,8 @@
       "Name" : "analytics-widget"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateAnalyticsWidgetMetadata",
@@ -6859,8 +6859,8 @@
       "Name" : "analytics-widget"
     } ],
     "SupportedBy" : {
-      "IAM Access Analyzer Policy Generation" : false,
-      "IAM Action Last Accessed" : false
+      "IAM Access Analyzer Policy Generation" : true,
+      "IAM Action Last Accessed" : true
     }
   }, {
     "Name" : "UpdateAttachedFilesConfiguration",
@@ -11810,6 +11810,17 @@
     "SDK" : [ {
       "Name" : "connect",
       "Method" : "search_security_profiles",
+      "Package" : "Boto3"
+    } ]
+  }, {
+    "Name" : "SearchTaskTemplates",
+    "AuthorizedActions" : [ {
+      "Name" : "GetTaskTemplate",
+      "Service" : "connect"
+    } ],
+    "SDK" : [ {
+      "Name" : "connect",
+      "Method" : "search_task_templates",
       "Package" : "Boto3"
     } ]
   }, {

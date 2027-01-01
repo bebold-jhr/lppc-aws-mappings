@@ -1821,6 +1821,9 @@
         "iam:PassedToService" : [ "appstream.amazonaws.com" ]
       },
       "Service" : "iam"
+    }, {
+      "Name" : "CreateTags",
+      "Service" : "ec2"
     } ],
     "SDK" : [ {
       "Name" : "appstream",

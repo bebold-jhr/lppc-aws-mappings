@@ -1347,6 +1347,9 @@
         "IsWrite" : false
       }
     },
+    "Resources" : [ {
+      "Name" : "datashare"
+    } ],
     "SupportedBy" : {
       "IAM Access Analyzer Policy Generation" : true,
       "IAM Action Last Accessed" : true

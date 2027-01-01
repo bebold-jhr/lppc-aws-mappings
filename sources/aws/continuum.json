@@ -1969,6 +1969,9 @@
         "iam:PassedToService" : [ "collector.continuum.amazonaws.com" ]
       },
       "Service" : "iam"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "continuum"
     } ],
     "SDK" : [ {
       "Name" : "continuum",

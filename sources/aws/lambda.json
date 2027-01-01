@@ -4071,7 +4071,7 @@
   }, {
     "Name" : "InvokeAsync",
     "AuthorizedActions" : [ {
-      "Name" : "InvokeAsync",
+      "Name" : "InvokeFunction",
       "Service" : "lambda"
     } ],
     "SDK" : [ {

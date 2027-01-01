@@ -552,6 +552,7 @@
     "Name" : "DisassociateVirtualMachinesFromCloudVmCluster",
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2129,6 +2130,13 @@
     } ]
   }, {
     "Name" : "DisassociateVirtualMachinesFromCloudVmCluster",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteDbNode",
+      "Service" : "odb"
+    }, {
+      "Name" : "DisassociateVirtualMachinesFromCloudVmCluster",
+      "Service" : "odb"
+    } ],
     "SDK" : [ {
       "Name" : "odb",
       "Method" : "disassociate_virtual_machines_from_cloud_vm_cluster",

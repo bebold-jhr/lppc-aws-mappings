@@ -2966,6 +2966,9 @@
     "AuthorizedActions" : [ {
       "Name" : "StartDeploymentConfigurationJob",
       "Service" : "aws-marketplace"
+    }, {
+      "Name" : "TagResource",
+      "Service" : "aws-marketplace"
     } ],
     "SDK" : [ {
       "Name" : "marketplace-deployment",

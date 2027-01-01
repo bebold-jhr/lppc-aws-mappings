@@ -2913,7 +2913,7 @@
     }
   }, {
     "Name" : "ModifyDBInstance",
-    "ActionConditionKeys" : [ "rds:ManageMasterUserPassword" ],
+    "ActionConditionKeys" : [ "rds:ManageMasterUserPassword", "rds:PubliclyAccessible" ],
     "Annotations" : {
       "Properties" : {
         "IsDataPlane" : false,
@@ -3655,6 +3655,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys", "rds:DeletionProtection", "rds:req-tag/${TagKey}" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -6890,6 +6891,19 @@
     } ]
   }, {
     "Name" : "RestoreDBClusterGroupFromSnapshot",
+    "AuthorizedActions" : [ {
+      "Name" : "AddTagsToResource",
+      "Service" : "rds"
+    }, {
+      "Name" : "CreateDBClusterGroupAutomatedBackup",
+      "Service" : "rds"
+    }, {
+      "Name" : "RestoreDBClusterFromSnapshot",
+      "Service" : "rds"
+    }, {
+      "Name" : "RestoreDBClusterGroupFromSnapshot",
+      "Service" : "rds"
+    } ],
     "SDK" : [ {
       "Name" : "rds",
       "Method" : "restore_db_cluster_group_from_snapshot",

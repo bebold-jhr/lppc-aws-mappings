@@ -1370,6 +1370,7 @@
     "ActionConditionKeys" : [ "aws:RequestTag/${TagKey}", "aws:TagKeys" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -2282,6 +2283,16 @@
     } ]
   }, {
     "Name" : "UpdateModelVersion",
+    "AuthorizedActions" : [ {
+      "Name" : "PassRole",
+      "Context" : {
+        "iam:PassedToService" : [ "frauddetector.amazonaws.com" ]
+      },
+      "Service" : "iam"
+    }, {
+      "Name" : "UpdateModelVersion",
+      "Service" : "frauddetector"
+    } ],
     "SDK" : [ {
       "Name" : "frauddetector",
       "Method" : "update_model_version",

@@ -814,6 +814,7 @@
     "ActionConditionKeys" : [ "aws:ResourceTag/${TagKey}", "partnercentral:AllowAwsEngagement", "partnercentral:BusinessPlanItemStage", "partnercentral:BusinessPlanItemType", "partnercentral:Catalog" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -1026,6 +1027,7 @@
     "ActionConditionKeys" : [ "aws:ResourceTag/${TagKey}", "partnercentral:Catalog" ],
     "Annotations" : {
       "Properties" : {
+        "IsDataPlane" : false,
         "IsList" : false,
         "IsPermissionManagement" : false,
         "IsTaggingOnly" : false,
@@ -4423,6 +4425,10 @@
     } ]
   }, {
     "Name" : "DeleteBusinessPlanItem",
+    "AuthorizedActions" : [ {
+      "Name" : "DeleteBusinessPlanItem",
+      "Service" : "partnercentral"
+    } ],
     "SDK" : [ {
       "Name" : "partnercentral-account",
       "Method" : "delete_business_plan_item",
@@ -4540,6 +4546,10 @@
     } ]
   }, {
     "Name" : "DisassociateBusinessPlan",
+    "AuthorizedActions" : [ {
+      "Name" : "DisassociateBusinessPlan",
+      "Service" : "partnercentral"
+    } ],
     "SDK" : [ {
       "Name" : "partnercentral-account",
       "Method" : "disassociate_business_plan",

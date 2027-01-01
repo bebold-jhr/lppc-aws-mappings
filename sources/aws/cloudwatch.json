@@ -4653,9 +4653,6 @@
     "AuthorizedActions" : [ {
       "Name" : "GetRecords",
       "Service" : "cloudwatch"
-    }, {
-      "Name" : "ListMetrics",
-      "Service" : "cloudwatch"
     } ],
     "SDK" : [ {
       "Name" : "cloudwatchomni",
@@ -4930,13 +4927,7 @@
   }, {
     "Name" : "StartTelemetryQuery",
     "AuthorizedActions" : [ {
-      "Name" : "GetMetricData",
-      "Service" : "cloudwatch"
-    }, {
       "Name" : "GetRecords",
-      "Service" : "cloudwatch"
-    }, {
-      "Name" : "ListMetrics",
       "Service" : "cloudwatch"
     } ],
     "SDK" : [ {
@@ -5130,6 +5121,9 @@
   }, {
     "Name" : "UpdateLookup",
     "AuthorizedActions" : [ {
+      "Name" : "GetTelemetryQueryResults",
+      "Service" : "cloudwatch"
+    }, {
       "Name" : "UpdateLookup",
       "Service" : "cloudwatch"
     } ],
